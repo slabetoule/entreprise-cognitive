@@ -12,6 +12,11 @@ book:
   author: "Sylvain LABETOULE"
   downloads: [pdf, epub, docx]
   search: true
+  sidebar:
+    tools:
+      - icon: translate
+        text: "English edition"
+        href: https://slabetoule.github.io/entreprise-cognitive/en/
   page-footer:
     left: "© 2026 Sylvain LABETOULE, licence CC BY-SA 4.0"
   chapters:
