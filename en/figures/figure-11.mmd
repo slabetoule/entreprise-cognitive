@@ -1,0 +1,6 @@
+flowchart LR
+    A["Put a facade<br/>in front of the old system"] --> B["Read through it"]
+    B --> C["Write one action,<br/>which can be undone"]
+    C --> D["Move the function"]
+    D --> E["Switch off the old one,<br/>for real"]
+    E -.->|"next function"| C

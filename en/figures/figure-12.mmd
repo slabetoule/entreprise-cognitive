@@ -1,0 +1,7 @@
+flowchart LR
+    A["Who is asking?<br/>with what rights?"] --> M["Model<br/><i>can be wrong,<br/>can be deceived</i>"]
+    M --> B["Does the result have<br/>the right form?"]
+    B --> C["Is there any<br/>budget left?"]
+    C --> D{"Can it be<br/>undone?"}
+    D -->|"yes"| E["Act"]
+    D -->|"no"| F["A person<br/>confirms"]

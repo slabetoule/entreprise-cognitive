@@ -4,16 +4,19 @@
 
 Un livre pour les dirigeants : vingt et un chapitres, une entreprise fictive pour fil rouge, plus de trois cents références, et une page « Et si je me trompais ? » dans chaque chapitre.
 
+English edition: [The Cognitive Enterprise](en/README.md).
+
 ## Contenu
 
 - `chapitres/` : le texte, en Markdown
 - `figures/` : les schémas, en image et en source Mermaid (`.mmd`)
 - `_quarto.yml` : l'ordre des chapitres et les formats de sortie
+- `en/` : l'édition anglaise, avec la même organisation
 - `CHANGELOG.md` : ce qui change d'une version à l'autre
 
 ## Fabriquer le livre
 
-Installez [Quarto](https://quarto.org), puis lancez `quarto render`. Le site et les fichiers PDF, EPUB et Word arrivent dans `_book/`.
+Installez [Quarto](https://quarto.org), puis lancez `quarto render`. Le site et les fichiers PDF, EPUB et Word arrivent dans `_book/`. Pour l'édition anglaise : `quarto render en`.
 
 ## Signaler une erreur
 

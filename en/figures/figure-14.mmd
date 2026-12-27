@@ -1,0 +1,8 @@
+flowchart LR
+    A["Announced gain"] --> B["minus<br/>running costs"]
+    B --> C["minus<br/>checking and errors"]
+    C --> D["times the share<br/>really absorbed"]
+    D --> E["Net gain"]
+    E --> F{"Above the<br/>amount required?"}
+    F -->|"yes"| G["Commit"]
+    F -->|"no"| H["Rework<br/>or give up"]

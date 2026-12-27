@@ -1,0 +1,74 @@
+project:
+  type: book
+  output-dir: _book
+
+lang: en
+
+book:
+  title: "The Cognitive Enterprise"
+  subtitle: "Mastering Your Own Intelligence in the Age of Agents. Version 5.12, end of 2026"
+  author: "Sylvain LABETOULE"
+  downloads: [pdf, epub, docx]
+  search: true
+  page-footer:
+    left: "© 2026 Sylvain LABETOULE, CC BY-SA 4.0 license"
+  chapters:
+    - index.md
+    - chapters/introduction.md
+    - part: chapters/part-1.md
+      chapters:
+        - chapters/chapter-01.md
+        - chapters/chapter-02.md
+        - chapters/chapter-03.md
+        - chapters/chapter-04.md
+        - chapters/chapter-05.md
+        - chapters/chapter-06.md
+        - chapters/elsewhere-1.md
+    - part: chapters/part-2.md
+      chapters:
+        - chapters/chapter-07.md
+        - chapters/chapter-08.md
+        - chapters/chapter-09.md
+        - chapters/elsewhere-2.md
+    - part: chapters/part-3.md
+      chapters:
+        - chapters/chapter-10.md
+        - chapters/chapter-11.md
+        - chapters/meanwhile.md
+        - chapters/chapter-12.md
+        - chapters/chapter-13.md
+        - chapters/elsewhere-3.md
+    - part: chapters/part-4.md
+      chapters:
+        - chapters/chapter-14.md
+        - chapters/chapter-15.md
+        - chapters/chapter-16.md
+        - chapters/chapter-17.md
+        - chapters/elsewhere-4.md
+    - part: chapters/part-5.md
+      chapters:
+        - chapters/chapter-18.md
+        - chapters/chapter-19.md
+        - chapters/chapter-20.md
+        - chapters/chapter-21.md
+    - chapters/conclusion.md
+    - chapters/appendix-steps.md
+    - chapters/appendix-worksheets.md
+    - chapters/bibliography.md
+
+number-sections: false
+toc: true
+toc-depth: 2
+
+format:
+  html:
+    theme: cosmo
+  typst:
+    toc-depth: 1
+    papersize: a5
+    fontsize: 10pt
+    margin:
+      x: 1.6cm
+      y: 1.8cm
+  epub: default
+  docx: default

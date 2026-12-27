@@ -2,6 +2,7 @@
 
 ## 5.12, fin 2026
 
+- Première édition anglaise, dans le dossier `en/`. L'édition française reste la version de référence.
 - Notes : les textes à récupérer dans leur version intégrale sont indiqués.
 
 ## 5.11, fin 2026

@@ -1,0 +1,8 @@
+flowchart LR
+    A["One department<br/>observes"] -->|"signal"| B["A named person<br/>must reply"]
+    B -->|"I am changing"| C["Rule changed,<br/>signed, dated"]
+    B -->|"I am not changing"| D["Reason in writing"]
+    B -->|"disagreement of substance"| E["Top management<br/>arbitrates"]
+    E --> C
+    E --> D
+    C -->|"thirty days"| A
