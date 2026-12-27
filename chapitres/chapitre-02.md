@@ -95,7 +95,7 @@ Si personne ne parle, vous avez appris quelque chose de plus important que la li
 ---
 
 ### Notes {.unnumbered}
-1. *Fortune*, 7 octobre 2025, d'après l'*Australian Financial Review* et le ministère australien de l'emploi. Selon Deloitte, les corrections ne changent ni les constats ni les recommandations. Remboursement d'un peu plus de 97 000 dollars australiens, selon *CFO Dive*. *[Relecture juridique conseillée.]*
+1. *Fortune*, 7 octobre 2025, d'après l'*Australian Financial Review* et le ministère australien de l'emploi. Selon Deloitte, les corrections ne changent ni les constats ni les recommandations. Remboursement d'un peu plus de 97 000 dollars australiens, selon *CFO Dive*.
 2. Éditions Tissot, *Le shadow IA en entreprise : comprendre les risques et réussir à y faire face*, juillet 2026, et enquête citée en note 3. BlackFog, 27 janvier 2026 : 49 % de 2 000 salariés britanniques et américains emploient des outils non autorisés. WalkMe, 27 août 2025 : 78 % de 1 000 salariés américains qui se servent déjà de l'IA emploient des outils que leur employeur n'a pas fournis. Deux enquêtes commandées par des éditeurs.
 3. Wakefield Research pour PagerDuty, avril 2026, 1 250 professionnels d'entreprises de plus de 500 millions de dollars de chiffre d'affaires. Enquête commandée par un éditeur, méthode publiée.
 4. *TechCrunch*, 2 mai 2023, d'après Bloomberg. Faits connus par la presse et une déclaration de l'entreprise.

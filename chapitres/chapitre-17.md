@@ -122,7 +122,7 @@ Rangez la feuille. Vous venez de rédiger la première version de votre souverai
 12. Datadog, *State of AI Engineering*, 21 avril 2026. Plus de mille clients de l'éditeur, plus équipés que la moyenne.
 13. Junlong Li et al., *AgentBaton: Efficient Model Collaboration in Agentic Tasks*, arXiv 2610.35959, octobre 2026. Baisse moyenne de 65,9 % sur deux bancs d'essai. L'ordre inverse, du modèle économique vers le puissant, donnait de moins bons résultats.
 14. Calcul de l'auteur : 10 M€ × 10 % = 1 M€ ; 50 M€ × 2 % = 1 M€.
-15. *LeMagIT*, *ChannelNews* et *IT Social*, septembre 2026 : 12 fournisseurs et 27 services qualifiés, plateforme d'IA d'un fournisseur en cours d'examen. Chiffres concordants avec un relevé du catalogue de l'ANSSI daté du 15 septembre. Des offres d'IA sont annoncées sur des infrastructures qualifiées, ce qui ne qualifie pas l'offre elle-même. *[Catalogue à consulter de nouveau avant publication.]*
+15. *LeMagIT*, *ChannelNews* et *IT Social*, septembre 2026 : 12 fournisseurs et 27 services qualifiés, plateforme d'IA d'un fournisseur en cours d'examen. Chiffres concordants avec un relevé du catalogue de l'ANSSI daté du 15 septembre. Des offres d'IA sont annoncées sur des infrastructures qualifiées, ce qui ne qualifie pas l'offre elle-même.
 16. ENISA, page du schéma EUCS ; Commission européenne, COM(2026) 502, 3 juin 2026 ; analyse de Covington, 11 juin 2026.
 17. Microsoft, communiqué du 21 juillet 2026 ; France 24, 21 juillet 2026.
 18. SOMO, *Nvidia's Investment Boom*, juin 2026 (80 à 90 % des processeurs discrets de centre de données) ; hubfi.fr, juin 2026, d'après Precedence Research (70,3 % en 2025) ; *LeMagIT*, juillet 2026. Les périmètres diffèrent.

@@ -114,10 +114,10 @@ Choisissez un seul incident du mois dernier. Demandez à trois services qu'il n'
 ---
 
 ### Notes {.unnumbered}
-1. Anton R. Valukas, témoignage écrit devant le Sénat des États-Unis, 2014, au sujet de son enquête commandée par General Motors. Antérieur à l'IA générative. Bilan définitif du fonds : 124 décès et 275 blessés indemnisables (CBC, décembre 2015). *[Rapport complet d'enquête à consulter.]*
+1. Anton R. Valukas, témoignage écrit devant le Sénat des États-Unis, 2014, au sujet de son enquête commandée par General Motors. Antérieur à l'IA générative. Bilan définitif du fonds : 124 décès et 275 blessés indemnisables (CBC, décembre 2015). Le rapport d'enquête complet n'a pas été consulté.
 2. Mark Foster, *The Cognitive Enterprise, Part 1: The journey to AI and the rise of platform-centric business architectures*, IBM Institute for Business Value, 2018. Document d'éditeur, cité pour l'origine du terme.
 3. James P. Walsh et Gerardo R. Ungson, « Organizational Memory », *Academy of Management Review*, vol. 16, n° 1, 1991, p. 57-91.
-4. Karl E. Weick et Karlene H. Roberts, « Collective Mind in Organizations: Heedful Interrelating on Flight Decks », *Administrative Science Quarterly*, vol. 38, n° 3, 1993, p. 357-381. Sur le renouvellement de l'équipage : Gene I. Rochlin, Todd R. La Porte et Karlene H. Roberts, « The Self-Designing High-Reliability Organization », *Naval War College Review*, vol. 40, n° 4, 1987. *[Texte intégral de Weick et Roberts à consulter.]*
+4. Karl E. Weick et Karlene H. Roberts, « Collective Mind in Organizations: Heedful Interrelating on Flight Decks », *Administrative Science Quarterly*, vol. 38, n° 3, 1993, p. 357-381. Sur le renouvellement de l'équipage : Gene I. Rochlin, Todd R. La Porte et Karlene H. Roberts, « The Self-Designing High-Reliability Organization », *Naval War College Review*, vol. 40, n° 4, 1987. Texte intégral de Weick et Roberts non consulté.
 5. Kai-Fu Lee, *AI Native: The Mandate to Transform Your Company*, Crown Currency, novembre 2026. L'auteur dirige une entreprise d'IA qui vend plusieurs des dispositifs qu'il décrit.
 6. Michael Polanyi, *The Tacit Dimension*, 1966, p. 4.
 7. Ikujiro Nonaka, « A Dynamic Theory of Organizational Knowledge Creation », *Organization Science*, vol. 5, n° 1, 1994, p. 14-37.

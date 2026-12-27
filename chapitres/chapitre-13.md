@@ -128,7 +128,7 @@ Sa réponse sera peut-être meilleure que celle de votre comité. Elle sera sûr
 8. Loi n° 132/2025, article 11, en vigueur le 10 octobre 2025, d'après *Il Sole 24 Ore*.
 9. Eurofound, *Collective bargaining on artificial intelligence at work*, 26 septembre 2025.
 10. Virginia Doellgast et al., *Global case studies of social dialogue on AI and algorithmic management*, OIT, document de travail 144, juillet 2025.
-11. Connect Europe et UNI Europa, déclaration commune sur l'intelligence artificielle dans les télécommunications, signée à Bruxelles le 13 novembre 2025. Lue dans sa version polonaise ; traduction de l'auteur. Date, lieu et passage contrôlés. *[Version anglaise introuvable en ligne ; à demander aux signataires.]*
+11. Connect Europe et UNI Europa, déclaration commune sur l'intelligence artificielle dans les télécommunications, signée à Bruxelles le 13 novembre 2025. Lue dans sa version polonaise ; traduction de l'auteur. Date, lieu et passage contrôlés.
 12. Enquête de la Friedrich-Ebert-Stiftung, décembre 2024, citée par Eurofound (note 9).
 13. *L'Assurance en mouvement*, 11 mai 2026. Accord signé par la CAT, la CFDT, la CFE-CGC, la CGT, FO et l'UNSA.
 14. *Dialogue social*, 27 mai 2026, et *FO*, 13 juillet 2026, qui détaille les quatre phases. Accord du 24 mars 2026 avec la CFDT, la CGT, FO et le SNJ.

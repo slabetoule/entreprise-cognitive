@@ -121,5 +121,5 @@ La plus éloignée des trois est votre vraie date de départ.
 7. McKinsey & Company, *The state of AI: How organizations are rewiring to capture value*, mars 2025. Enquête déclarative.
 8. John P. Kotter, « Leading Change: Why Transformation Efforts Fail », *Harvard Business Review*, mars-avril 1995.
 9. Règlement (UE) 2024/1689, article 50 et annexe III ; règlement (UE) 2026/1744 du 8 juillet 2026.
-10. Règlement (UE) 2023/2854, article 29 : suppression à compter du 12 janvier 2027. Une révision de ce règlement est en discussion. Le texte de compromis du Conseil, à l'été 2026, maintenait la suppression des frais (Greenberg Traurig, juillet 2026). *[État du texte à revoir avant publication.]*
+10. Règlement (UE) 2023/2854, article 29 : suppression à compter du 12 janvier 2027. Une révision de ce règlement est en discussion. Le texte de compromis du Conseil, à l'été 2026, maintenait la suppression des frais (Greenberg Traurig, juillet 2026). Fin 2026, cette révision n'était pas adoptée.
 11. Anton Korinek, Charles I. Jones, Szymon Sacher, Tess Cotter et Peter McCrory, *Economic Scenarios for Transformative AI*, The Anthropic Institute, document de travail 2026-02, septembre 2026. Scénarios et non prévisions ; institut lié à Anthropic.

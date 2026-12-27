@@ -1,5 +1,11 @@
 # Journal des versions
 
+## 5.11, fin 2026
+
+- Notes : les rappels de travail sont remplacés par une mention claire quand une source n'a pas été lue dans son texte d'origine.
+- Chapitre 14 : précision sur les frais de sortie de données quand deux services en nuage sont utilisés en parallèle.
+- Chapitre 20 : état de la révision du règlement européen sur les données à la fin de 2026.
+
 ## 5.10, fin 2026
 
 - Première édition ouverte.
