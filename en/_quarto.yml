@@ -68,6 +68,7 @@ toc-depth: 2
 format:
   html:
     theme: cosmo
+    lightbox: true
   typst:
     toc-depth: 1
     papersize: a5
