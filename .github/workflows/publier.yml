@@ -12,12 +12,12 @@ jobs:
     environment:
       name: github-pages
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: quarto-dev/quarto-actions/setup@v2
       - run: quarto render
       - run: quarto render en
       - run: cp -r en/_book _book/en
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _book
-      - uses: actions/deploy-pages@v4
+      - uses: actions/deploy-pages@v5
