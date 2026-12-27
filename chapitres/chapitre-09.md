@@ -63,7 +63,7 @@ Comment donner une chance à Julien ? En transformant son travail, non en l'exh
 
 **Garder des jours sans assistance.** Chaque trimestre, une part du travail se fait à la main. On compare. Si l'écart grandit, le savoir-faire s'en va, et l'on est prévenu à temps.
 
-**Lui donner le pouvoir de dire non.** Refuser doit coûter autant de clics qu'accepter. Si un refus impose un formulaire et une explication à trois niveaux, alors que l'accord tient en un geste, vous avez déjà décidé à sa place.
+**Lui donner le pouvoir de dire non.** Refuser doit coûter autant de clics qu'accepter. Si un refus impose un formulaire et une explication à trois niveaux, alors que l'accord tient en un geste, vous avez déjà décidé à sa place. Refuser a aussi un prix que l'écran ne montre pas. Contredire un outil que la direction a voulu, c'est risquer de passer pour celui qui freine. Remerciez donc en public le premier refus fondé.
 
 ## Quand l'humain ne sert à rien {.unnumbered}
 L'honnêteté commande d'aller jusqu'au bout : il est des cas où l'humain dans la boucle n'apporte rien, et où mieux vaut le retirer.

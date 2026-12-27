@@ -42,6 +42,8 @@ Prenez « client ». Au commerce, c'est une société. À la facturation, un c
 
 Choisissez donc une demi-douzaine d'objets, sans plus : client, produit, contrat, incident, décision, personne responsable. Écrivez ce que chacun signifie et comment ils se relient. L'éditeur Notion, dans un guide de 2026, donne le même conseil de commencer petit.³ Et regardez d'abord si votre métier ne l'a pas déjà fait, comme les télécommunications, qui partagent un modèle d'information depuis des années.⁴ Une norme ennuyeuse que l'on n'a pas eu à inventer est un cadeau.
 
+N'attendez pas une définition unique, elle peut demander des années. Écrivez les trois sens, la correspondance entre eux, et le nom de celui qui tranche.
+
 « Décision » figure dans la liste à dessein. On conserve les contrats, les factures, les courriels, rarement les raisons. Or la question la plus fréquente dans une entreprise est peut-être : « pourquoi fait-on comme cela ? » Les développeurs de logiciels ont une pratique que l'on peut leur emprunter : une page par décision importante, avec le contexte, le choix et ses conséquences.⁵ On ne l'efface jamais. On en écrit une autre qui la remplace.
 
 ## Cette carte a un nom {.unnumbered}

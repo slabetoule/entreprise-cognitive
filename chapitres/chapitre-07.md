@@ -34,6 +34,8 @@ Je propose de ranger toute décision dans l'une de ces trois familles.
 
 **La décision arbitrée** ne se délègue pas. Je n'invoque aucun principe sacré. Une machine cherche à atteindre un objectif qu'on lui a donné ; or arbitrer, c'est choisir entre des objectifs. Elle ne peut pas calculer ce que vous n'avez pas encore décidé de vouloir.
 
+Une préférence écrite, chiffrée et signée devient une règle, que la machine peut appliquer dans ses limites. L'arbitrage n'a pas disparu : il a eu lieu une fois, en amont, et il se révise.
+
 ## Les trois questions {.unnumbered}
 Pour ranger une décision, posez trois questions dans cet ordre.
 

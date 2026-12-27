@@ -63,7 +63,7 @@ How can Julien be given a chance? By transforming his work, not by urging him to
 
 **Keep days without assistance.** Every quarter, part of the work is done by hand. You compare. If the gap grows, the skill is going, and you are warned in time.
 
-**Give him the power to say no.** Refusing must cost as many clicks as accepting. If a refusal requires a form and an explanation at three levels, while agreement takes a single gesture, you have already decided in his place.
+**Give him the power to say no.** Refusing must cost as many clicks as accepting. If a refusal requires a form and an explanation at three levels, while agreement takes a single gesture, you have already decided in his place. Refusing also has a price that the screen does not show. To contradict a tool that management wanted is to risk being seen as the one who slows things down. So thank, in public, the first person whose refusal proves well founded.
 
 ## When the Human Is of No Use {.unnumbered}
 Honesty requires going all the way: there are cases in which the human in the loop contributes nothing, and is better removed.

@@ -42,6 +42,8 @@ Take "customer." In sales, it is a company. In billing, an account. In support, 
 
 So choose half a dozen objects, no more: customer, product, contract, incident, decision, person responsible. Write down what each one means and how they relate to one another. The software company Notion, in a 2026 guide, gives the same advice to start small.³ And look first to see whether your industry has not already done it, like telecommunications, which has shared an information model for years.⁴ A boring standard that you did not have to invent is a gift.
 
+Do not wait for a single definition; it can take years. Write down the three meanings, how they correspond, and the name of the person who settles disputes.
+
 "Decision" is on the list on purpose. We keep contracts, invoices, emails, rarely the reasons. Yet the most frequent question in a company may well be, "Why do we do it like that?" Software developers have a practice that can be borrowed from them: one page per important decision, with the context, the choice, and its consequences.⁵ It is never erased. Another is written to replace it.
 
 ## This Map Has a Name {.unnumbered}

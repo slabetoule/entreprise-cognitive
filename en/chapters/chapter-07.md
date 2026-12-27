@@ -34,6 +34,8 @@ I suggest sorting every decision into one of these three families.
 
 **The arbitrated decision** cannot be delegated. I am not invoking any sacred principle. A machine seeks to reach an objective it has been given; to arbitrate is to choose between objectives. It cannot calculate what you have not yet decided to want.
 
+A preference that has been written down, quantified, and signed becomes a rule, which the machine can apply within its limits. The arbitration has not disappeared: it took place once, upstream, and it can be revised.
+
 ## The Three Questions {.unnumbered}
 To sort a decision, ask three questions in this order.
 

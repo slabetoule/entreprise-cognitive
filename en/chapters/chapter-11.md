@@ -57,6 +57,8 @@ I therefore recommend a cell of five, with a tolerance of four to six.
 | Evaluator | 1 | Running the checks | Saying what a good answer is |
 | Operator | 1 | Monitoring, first diagnosis | Deciding to stop |
 
+These are roles before they are positions. An evaluator or an operator can serve several cells; they cannot evaluate what they have built.
+
 Below four, a role or a backup is missing. That can be accepted for a few months of exploration, with no customer at the end. Above six, there must be a good reason: a heavily regulated field, several countries. From nine up, split.
 
 I owe the reader a clarification. I have found no study that compares, over several years and in real conditions, teams of three people equipped with agents and larger teams. Anyone who presents you with a proven ideal size is going too far, myself included. What you have just read is an argument. Its assumptions are on the table; you can contest them one by one.

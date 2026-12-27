@@ -1,6 +1,6 @@
 # L'entreprise cognitive
 
-*Maîtriser son intelligence au temps des agents*, par Sylvain LABETOULE. Version 5.12, fin 2026.
+*Maîtriser son intelligence au temps des agents*, par Sylvain LABETOULE. Version 5.13, fin 2026.
 
 Un livre pour les dirigeants : vingt et un chapitres, une entreprise fictive pour fil rouge, plus de trois cents références, et une page « Et si je me trompais ? » dans chaque chapitre.
 
@@ -32,4 +32,4 @@ Le texte juridique complet est dans [LICENSE](LICENSE).
 
 ## Citer
 
-> Sylvain LABETOULE, *L'entreprise cognitive. Maîtriser son intelligence au temps des agents*, version 5.12, 2026, CC BY-SA 4.0.
+> Sylvain LABETOULE, *L'entreprise cognitive. Maîtriser son intelligence au temps des agents*, version 5.13, 2026, CC BY-SA 4.0.

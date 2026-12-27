@@ -1,5 +1,9 @@
 # Journal des versions
 
+## 5.13, fin 2026
+
+- Cinq précisions, en français et en anglais : la préférence signée qui devient une règle (chapitre 7), le prix social d'un refus (chapitre 9), les rôles distingués des postes (chapitre 11), les mots que les services ne définissent pas de la même façon (chapitre 14), la durée de la première saison (chapitre 20).
+
 ## 5.12, fin 2026
 
 - Première édition anglaise, dans le dossier `en/`. L'édition française reste la version de référence.

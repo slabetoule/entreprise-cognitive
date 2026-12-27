@@ -57,6 +57,8 @@ Je recommande donc une cellule de cinq, avec une tolérance de quatre à six.
 | Évaluateur | 1 | L'exécution des contrôles | Dire ce qu'est une bonne réponse |
 | Exploitant | 1 | La surveillance, le premier diagnostic | Décider d'arrêter |
 
+Ce sont des rôles avant d'être des postes. Un évaluateur ou un exploitant peut servir plusieurs cellules ; il ne peut pas évaluer ce qu'il a construit.
+
 Au-dessous de quatre, il manque un rôle ou une doublure. On peut l'accepter quelques mois pour explorer, sans client au bout. Au-dessus de six, il faut une bonne raison : un domaine très réglementé, plusieurs pays. À partir de neuf, on scinde.
 
 Je dois au lecteur une précision. Je n'ai trouvé aucune étude qui compare, sur plusieurs années et en conditions réelles, des équipes de trois personnes équipées d'agents à des équipes plus nombreuses. Quiconque vous présente une taille idéale démontrée s'avance trop, moi compris. Ce que vous venez de lire est un raisonnement. Ses hypothèses sont sur la table, vous pouvez les contester une par une.
