@@ -1,5 +1,5 @@
 # Bibliographie du livre {.unnumbered}
-*État à fin 2026. 327 entrées, classées par thème, avec les chapitres où elles apparaissent. La nature et les limites de chaque source figurent dans les notes de chapitre. Quand l'article d'origine est payant ou épuisé, le lien mène à une notice ou à un article qui en rend compte.*
+*État à fin 2026. 336 entrées, classées par thème, avec les chapitres où elles apparaissent. La nature et les limites de chaque source figurent dans les notes de chapitre. Quand l'article d'origine est payant ou épuisé, le lien mène à une notice ou à un article qui en rend compte.*
 
 ## Organisation, savoir et histoire de la productivité {.unnumbered}
 | Référence | Chapitres |
@@ -275,6 +275,7 @@
 ## Sécurité et normes {.unnumbered}
 | Référence | Chapitres |
 |------------------|---|
+| ANSSI, *Recommandations de sécurité pour un système d'IA générative*, 29 avril 2024 ([lien](https://cyber.gouv.fr/sites/default/files/document/Recommandations_de_s%C3%A9curit%C3%A9_pour_un_syst%C3%A8me_d_IA_g%C3%A9n%C3%A9rative.pdf)) | 17 |
 | ANSSI, *Référentiel Cyber France*, version de travail, 17 mars 2026 ([lien](https://cyber.gouv.fr/reglementation/cybersecurite-systemes-dinformation/directives-nis-nis2-et-dispositif-saiv/directive-nis-2/)) | 16 |
 | Anthropic, *Detecting and countering misuse of AI: September 2026*, 10 septembre 2026 ([lien](https://www.anthropic.com/threat-intelligence-report-september-2026)) | 16 |
 | CERT-FR et ANSSI, *L'IA générative face aux menaces*, CERTFR-2026-CTI-001, 4 février 2026 ([lien](https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-001.pdf)) | 16, 17 |
@@ -284,6 +285,7 @@
 | Gouvernement australien et agences partenaires, *Opportunities for AI in cyber defence*, 2026 ([lien](https://www.cyber.gov.au/business-government/secure-design/artificial-intelligence/opportunities-for-ai-in-cyber-defence)) | 16 |
 | Greshake, Kai, et al., « Not what you've signed up for », 2023 ([lien](https://arxiv.org/abs/2302.12173)) | 16 |
 | Hu et al., *Agentic Backdoors via Pretraining Poisoning*, 2026 ([lien](https://arxiv.org/abs/2610.37741)) | 17 |
+| Instruction interministérielle n° 901 du 28 janvier 2015, présentation de l'ANSSI ([lien](https://cyber.gouv.fr/reglementation/cybersecurite-systemes-dinformation/protection-information-sensible-diffusion-restreinte/instruction-interministerielle-n901/)) | 17 |
 | ISO/IEC 42001:2023 ([lien](https://www.iso.org/standard/81230.html)) | 16 |
 | ISO/IEC TR 24027:2021 ([lien](https://www.iso.org/standard/77607.html)) | 7 |
 | Kim, Minoo, Lampos, Vasileios, et Drayson, George, *Removing the Needle in the Haystack*, 2026 ([lien](https://arxiv.org/abs/2610.00348)) | 17 |
@@ -309,14 +311,20 @@
 | Assemblée nationale, réponse à la question écrite n° 9017 ([lien](https://questions.assemblee-nationale.fr/q17/17-9017QE.htm)) | 7 |
 | *Clarifying Lawful Overseas Use of Data Act*, États-Unis, 2018 ; analyses de Thiébaut Devergranne ([lien](https://www.donneespersonnelles.fr/cloud-souverain)) | 4 |
 | Code du travail, articles L. 1121-1, L. 1132-1, L. 1222-4, L. 1233-3, L. 2242-20, L. 2312-8 et L. 2312-38 ([lien](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043975196)) | 2, 7, 13 |
+| Commission européenne, *Navigating the AI Act*, questions et réponses, consulté fin 2026 ([lien](https://digital-strategy.ec.europa.eu/fr/faqs/navigating-ai-act)) | 17 |
 | Cour d'appel de Paris, arrêt du 21 mai 2026, RG 25/13232 ; [second arrêt, RG 25/13234](https://www.courdecassation.fr/decision/6a0fed0dcdc6046d47888e35) ([lien](https://www.doctrine.fr/d/CA/Paris/2026/CAPBE8A17DB86E5D339EB11)) | 13 |
 | Cour de cassation, chambre sociale, 9 décembre 2026, n° 24-22.856 ([lien](https://www.dalloz-actualite.fr/document/soc-9-dec-2026-fs-b-n-24-22856)) | 13 |
 | Cour de justice de l'Union européenne, 7 décembre 2023, *SCHUFA Holding (Scoring)*, C-634/21 ([lien](https://curia.europa.eu/jcms/jcms/p1_4213241/fr)) | 8, 9 |
+| Direction générale des entreprises, guide de déclaration des incidents affectant les réseaux, à l'usage des opérateurs ([lien](https://www.entreprises.gouv.fr/files/files/Publications/2022/Guides/guide-operateurs-declaration-incidents-reseaux.pdf)) | 17 |
+| Décret n° 2026-209 du 24 mars 2026 sur l'hébergement des données de santé, d'après le ministère de la Santé ([lien](https://sante.gouv.fr/actualites-presse/presse/communiques-de-presse/article/un-decret-renforce-les-obligations-des-hebergeurs-de-donnees-de-sante-en)) | 17 |
 | Défenseur des droits et CNIL, *Algorithmes : prévenir l'automatisation des discriminations*, 2020 ([lien](https://www.cnil.fr/fr/algorithmes-et-discriminations-le-defenseur-des-droits-avec-la-cnil-appelle-une-mobilisation)) | 7 |
-| Règlement (UE) 2022/2554 (*DORA*) ([lien](https://eur-lex.europa.eu/eli/reg/2022/2554/oj/fra)) | 4, 16 |
+| Haute Autorité de santé et CNIL, *IA en contexte de soins : accompagner le bon usage*, novembre 2026 ([lien](https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf)) | 17 |
+| Loi n° 2026-1234 du 23 décembre 2026 sur la résilience des infrastructures critiques et la cybersécurité ([lien](https://politique.pappers.fr/document/loi-n-2026-1234-23-decembre-2026-relative-resilience-infrastructures-critiques-renforcement-cybersecurite-1-JORFTEXT000055332485)) | 17 |
+| Règlement (UE) 2022/2554 (*DORA*) ([lien](https://eur-lex.europa.eu/eli/reg/2022/2554/oj/fra)) | 4, 16, 17 |
 | Règlement (UE) 2023/2854 sur les données ; analyse de Thiébaut Devergranne, mars 2026 ([lien](http://data.europa.eu/eli/reg/2023/2854/oj)) | 14, 20 |
-| Règlement (UE) 2024/1689 sur l'intelligence artificielle ([lien](http://data.europa.eu/eli/reg/2024/1689/oj)) | 2, 9, 13, 20 |
+| Règlement (UE) 2024/1689 sur l'intelligence artificielle ([lien](http://data.europa.eu/eli/reg/2024/1689/oj)) | 2, 9, 13, 17, 20 |
 | Règlement (UE) 2026/1744 du 8 juillet 2026, *Digital Omnibus on AI* ([lien](http://data.europa.eu/eli/reg/2026/1744/oj)) | 2, 9, 20 |
+| Seban Avocats, analyse du guide sur l'IA en contexte de soins, 2026 ([lien](https://www.seban-associes.avocat.fr/e-sante-publication-dun-guide-de-bon-usage-de-lintelligence-artificielle-en-contexte-de-soins/)) | 17 |
 | Tribunal judiciaire de Paris, 10 février 2026, n° 25/57412, et 2 septembre 2025, n° 25/53278 ([ordonnance de 2025](https://www.labase-lextenso.fr/documents/standard/d-tj-de-paris-ref-2-sept-2025-n-25-53278-68f8cb3145823599178716.pdf)) ([lien](https://www.labase-lextenso.fr/documents/standard/d-tj-paris-10-fevr-2026-n-2557412-69ca6e4317812368346731.pdf)) | 13 |
 | Éditions Tissot, *IA et recrutement : quelles obligations pour l'employeur ?*, 2026 ([lien](https://www.editions-tissot.fr/guide/ia-recrutement-obligations-employeur)) | 7 |
 
@@ -343,6 +351,7 @@
 | Agence internationale de l'énergie, *Energy and AI*, 2025 ([lien](https://www.iea.org/reports/energy-and-ai/executive-summary)) | 17 |
 | Anthropic, *Redeploying Fable 5*, 30 juin 2026 ; Mayer Brown, *Commerce Department Extends Export Controls to Advanced AI Models*, 30 juin 2026 ([lien](https://www.anthropic.com/news/redeploying-fable-5)) | Intro |
 | Artificial Analysis, *Mistral 5 Flash scores 40 on the Intelligence Index*, 17 décembre 2026 ([lien](https://artificialanalysis.ai/articles/mistral-5-flash-and-nano)) | 17 |
+| Banque centrale européenne, priorités prudentielles, 19 novembre 2026 ([lien](https://www.bankingsupervision.europa.eu/framework/supervisory-policy/html/ssm.supervisory_priorities202611.fr.html)) | 17 |
 | Braadbaart, Jonas, *Why cheaper tokens isn't a good reason to own your LLMs*, ML6, 3 juillet 2026 ([lien](https://ml6.eu/en/blog/why-cheaper-tokens-isnt-a-good-reason-to-own-your-llms)) | 17 |
 | Commission européenne, communiqué IP/26/1708, 30 juillet 2026 ; EuroHPC ([lien](https://digital-strategy.ec.europa.eu/en/news/eu-launches-ai-gigafactories-call-boost-europes-computing-capacity-and-unlock-more-eu30-billion)) | Concl. |
 | Commission européenne, OSOR, *Schleswig-Holstein's open source strategy: a year on* ([lien](https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/schleswig-holsteins-open-source-strategy-year)) | 17 |

@@ -42,7 +42,7 @@ La cinquième partie les met en mouvement. Elle commence par le chapitre auquel 
 
 D'autres suivent une route voisine. Dans *Révolution IA*, dont la deuxième édition a paru en octobre 2026, Pierre Matuchet, dirigeant chez Adecco, défend lui aussi l'idée que les modèles se louent, et que ce qui apprend de vos décisions doit rester chez vous.³ Nous partons du même constat, sans regarder au même endroit. Sa question est celle du pouvoir : qui arbitre, quand des agents travaillent aux côtés des équipes ? La mienne est celle du passage : comment ce qu'un service a compris atteint-il celui qui en a besoin, et que reste-t-il de ce savoir le jour où le fournisseur se tait ?
 
-Chaque chapitre se termine de la même façon. J'y cherche en quoi je pourrais me tromper, puis je propose un geste à essayer lundi. Une première annexe réunit ces vingt et un gestes, dans l'ordre où je les ferais. Une seconde propose cinq feuilles de travail, à recopier.
+Chaque chapitre se termine de la même façon. J'y cherche en quoi je pourrais me tromper, puis je propose un geste à essayer lundi. Une première annexe réunit ces vingt et un gestes, dans l'ordre où je les ferais. Une seconde propose six feuilles de travail, à recopier.
 
 ## Une entreprise qui n'existe pas {.unnumbered}
 Vous allez rencontrer Verdal. Autant vous prévenir tout de suite : **Verdal est une invention.** Ses dix mille salariés, sa directrice générale, ses réclamations et ses ennuis sortent de mon imagination. Aucune entreprise réelle ne se cache derrière elle, et aucun de ses chiffres ne prouve quoi que ce soit.

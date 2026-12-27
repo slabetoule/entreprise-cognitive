@@ -1,4 +1,4 @@
-# Second Appendix. Five Worksheets {.unnumbered}
+# Second Appendix. Six Worksheets {.unnumbered}
 These sheets are meant to be copied, crossed out, and adapted. None of them requires software. If one of them calls for training, simplify it.
 
 ## 1. Where Do You Stand? {.unnumbered}
@@ -73,11 +73,28 @@ For any contract that affects a decision (Chapters 4 and 17). Ask for the answer
 | **Who chooses the model, task by task?** | A rule that belongs to us, and that we can change |
 | **What becomes of our data?** | Where they go, who reads them, whether they are used to train a model, when they are erased |
 | **What happens if usage explodes?** | A ceiling that we set, and what happens once it is reached |
+| **What happens if the price doubles?** | Notice, the right to leave without penalty, and the name of the model that would take over |
 | **How long are we bound?** | A period shorter than the one over which we can foresee our needs |
 
 Begin with the first line, even if it delays the signature. Verdal's purchasing director had obtained a 40% discount and three pages on reversibility. What he lacked was that day.
 
-## 5. The Signal {.unnumbered}
+## 5. The Tripwires {.unnumbered}
+To be filled in during the first month, then reread every quarter (Chapter 21, which also says what each tripwire sets off). The thresholds are mine: correct them before you begin, never on the day the wire snaps.
+
+| The tripwire | Our threshold | Who triggers it | Last check |
+|--------------------------|----------------------------------|------------------|------------------|
+| **The cost of a new use** | The third exceeds 80% of the first | | |
+| **The hours saved** | Fewer than 30% have a destination after a year | | |
+| **Agreement and consultation** | A single real use has escaped them | | |
+| **Human oversight** | Hardly any disagreement with the machine remains | | |
+| **The reference cases** | No update for two quarters | | |
+| **Staffing** | It falls below the minimum of Chapter 11 | | |
+| **The exit** | No switchover trial in a year | | |
+| **Signals between departments** | Unanswered for more than a month | | |
+
+An empty box in the third column means that the wire is attached to nothing.
+
+## 6. The Signal {.unnumbered}
 Half a page, written by one department for another (Chapter 18). The example takes up the heating unit of the other Verdal.
 
 | The heading | The example |
@@ -90,6 +107,6 @@ Half a page, written by one department for another (Chapter 18). The example tak
 | **The reply** | *I am changing*, *I am not changing, because*, or *I need this* |
 | **The check** | In thirty days, and the sender is told |
 
-If you were to copy out only one of these sheets, I would take this one. The other four make a company safer. Only the last makes it cognitive.
+If you were to copy out only one of these sheets, I would take this one. The other five make a company safer. Only the last makes it cognitive.
 
 *Several lines of the third and fourth sheets owe a great deal to the grids that Pierre Matuchet drew from his book* Révolution IA *and put online: the rules never written down, the errors that are not accepted, the cost of a completed task, the consumption ceiling, and the length of the commitment. His go further on the day-to-day management of an agent.*

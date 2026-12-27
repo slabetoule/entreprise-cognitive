@@ -38,7 +38,7 @@ Il y a aussi la pente que l'on ne remonte pas. Barry Staw a montré, dès 1976, 
 ## Les fils à tendre {.unnumbered}
 Verdal a laissé filer bien des occasions de se sauver, qui, sur le moment, avaient l'apparence de détails. D'où la nécessité de décider *avant* ce qui déclenchera l'arrêt. Au cœur de l'action, il est trop tard : les bonnes raisons ne manquent jamais.
 
-Je propose huit fils, à tendre au premier mois. Les seuils sont les miens. Changez-les si vous voulez. Écrivez-les.
+Je propose huit fils, à tendre au premier mois. Les seuils sont les miens. Changez-les si vous voulez. Écrivez-les. La seconde annexe en donne la feuille.
 
 | L'objet surveillé | Le fil casse quand… | Et alors, sans débat… |
 |---|---|---|

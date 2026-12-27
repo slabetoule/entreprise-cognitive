@@ -42,7 +42,7 @@ Le droit commence à s'y intéresser. Nous avons vu au chapitre précédent que 
 ## Mesurer le désaccord {.unnumbered}
 Quel est le meilleur indicateur d'un bon contrôle ? Le désaccord.
 
-Comptez la part des propositions que l'humain modifie ou refuse. Si elle s'approche de zéro, ne vous félicitez pas. Deux explications sont possibles : la machine est parfaite, ou plus personne ne regarde. Seul un contrôle indépendant peut les départager.
+Comptez la part des propositions que l'humain modifie ou refuse. Si elle s'approche de zéro, ne vous félicitez pas. Trois explications sont possibles : la machine est parfaite, plus personne ne regarde, ou plus personne n'ose le dire. Un contrôle indépendant isole la première. Pour distinguer les deux autres, il faut parler aux gens.
 
 ![](../figures/figure-06.png){width=94% fig-alt="Schéma décrit dans le texte"}
 

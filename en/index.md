@@ -1,6 +1,6 @@
 # About This Edition {.unnumbered}
 
-**Version 5.13, end of 2026.** This book is for people who run an organization and want to remain masters of its intelligence. The facts it cites will age: it is therefore updated, and every version remains available.
+**Version 5.14, end of 2026.** This book is for people who run an organization and want to remain masters of its intelligence. The facts it cites will age: it is therefore updated, and every version remains available.
 
 This is the English translation of the French edition, which is the reference version. If the two differ, the French text prevails. Legal texts and court rulings are paraphrased, not officially translated.
 
@@ -14,4 +14,4 @@ You may copy, translate, adapt, and sell this book on three conditions: credit t
 
 ## Cite This Book {.unnumbered}
 
-> Sylvain LABETOULE, *The Cognitive Enterprise. Mastering Your Own Intelligence in the Age of Agents*, version 5.13, 2026, CC BY-SA 4.0. Translated from *L'entreprise cognitive. Maîtriser son intelligence au temps des agents*.
+> Sylvain LABETOULE, *The Cognitive Enterprise. Mastering Your Own Intelligence in the Age of Agents*, version 5.14, 2026, CC BY-SA 4.0. Translated from *L'entreprise cognitive. Maîtriser son intelligence au temps des agents*.

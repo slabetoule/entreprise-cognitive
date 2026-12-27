@@ -42,7 +42,7 @@ The law is beginning to take an interest. We saw in the previous chapter that th
 ## Measuring Disagreement {.unnumbered}
 What is the best indicator of good oversight? Disagreement.
 
-Count the share of proposals that the human changes or refuses. If it approaches zero, do not congratulate yourself. Two explanations are possible: the machine is perfect, or nobody is looking anymore. Only an independent check can tell them apart.
+Count the share of proposals that the human changes or refuses. If it approaches zero, do not congratulate yourself. Three explanations are possible: the machine is perfect, nobody is looking anymore, or nobody dares to say so anymore. An independent check isolates the first. To tell the other two apart, you have to talk to people.
 
 ![](../figures/figure-06.png){width=87% fig-alt="Diagram described in the text"}
 

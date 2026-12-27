@@ -1,4 +1,4 @@
-# Seconde annexe. Cinq feuilles de travail {.unnumbered}
+# Seconde annexe. Six feuilles de travail {.unnumbered}
 Ces feuilles se recopient, se raturent et s'adaptent. Aucune ne demande de logiciel. Si l'une d'elles réclame une formation, simplifiez-la.
 
 ## 1. Où en êtes-vous ? {.unnumbered}
@@ -73,11 +73,28 @@ Pour tout contrat qui touche à une décision (chapitres 4 et 17). Demandez les 
 | **Qui choisit le modèle, tâche par tâche ?** | Une règle qui nous appartient, et que nous pouvons modifier |
 | **Que deviennent nos données ?** | Où elles vont, qui les lit, si elles servent à entraîner un modèle, quand elles sont effacées |
 | **Que se passe-t-il si l'usage explose ?** | Un plafond que nous réglons, et ce qui arrive une fois qu'il est atteint |
+| **Que se passe-t-il si le prix double ?** | Un préavis, le droit de partir sans pénalité, et le nom du modèle qui prendrait la suite |
 | **Combien de temps sommes-nous liés ?** | Une durée plus courte que celle pendant laquelle nous savons prévoir nos besoins |
 
 Commencez par la première ligne, même si elle retarde la signature. Le directeur des achats de Verdal avait obtenu 40 % de remise et trois pages sur la réversibilité. Il lui manquait cette journée-là.
 
-## 5. Le signal {.unnumbered}
+## 5. Les fils à tendre {.unnumbered}
+À remplir au premier mois, puis à relire chaque trimestre (chapitre 21, qui dit aussi ce que chaque fil déclenche). Les seuils sont les miens : corrigez-les avant de commencer, jamais le jour où le fil casse.
+
+| Le fil | Notre seuil | Qui le déclenche | Dernière vérification |
+|--------------------------|----------------------------------|------------------|------------------|
+| **Le coût d'un nouvel usage** | Le troisième dépasse 80 % du premier | | |
+| **Les heures gagnées** | Moins de 30 % ont une destination après un an | | |
+| **L'accord et la consultation** | Un seul usage réel y a échappé | | |
+| **Le contrôle humain** | Presque plus aucun désaccord avec la machine | | |
+| **Les cas de référence** | Pas de mise à jour depuis deux trimestres | | |
+| **L'effectif** | Il passe sous le minimum du chapitre 11 | | |
+| **La sortie** | Aucun essai de bascule en un an | | |
+| **Les signaux entre services** | Sans réponse depuis plus d'un mois | | |
+
+Une case vide dans la troisième colonne signifie que le fil n'est attaché à rien.
+
+## 6. Le signal {.unnumbered}
 Une demi-page, écrite par un service pour un autre (chapitre 18). L'exemple reprend le boîtier de l'autre Verdal.
 
 | La rubrique | L'exemple |
@@ -90,6 +107,6 @@ Une demi-page, écrite par un service pour un autre (chapitre 18). L'exemple rep
 | **La réponse** | *Je change*, *je ne change pas, parce que*, ou *il me manque ceci* |
 | **La vérification** | Dans trente jours, et l'émetteur est prévenu |
 
-Si vous ne deviez recopier qu'une de ces feuilles, je prendrais celle-ci. Les quatre autres rendent une entreprise plus sûre. Seule la dernière la rend cognitive.
+Si vous ne deviez recopier qu'une de ces feuilles, je prendrais celle-ci. Les cinq autres rendent une entreprise plus sûre. Seule la dernière la rend cognitive.
 
 *Plusieurs lignes de la troisième et de la quatrième feuille doivent beaucoup aux grilles que Pierre Matuchet a tirées de son livre* Révolution IA *et mises en ligne : les règles jamais écrites, les erreurs que l'on n'accepte pas, le coût d'une tâche aboutie, le plafond de consommation et la durée d'engagement. Les siennes vont plus loin sur le pilotage quotidien d'un agent.*

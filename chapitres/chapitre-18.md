@@ -147,6 +147,8 @@ J'ai fait lire ce chapitre à Hélène. Elle n'existe pas, mais elle a l'habitud
 
 **« Vous ouvrez vos portes à la terre entière ? »** À quelques partenaires, sur quelques sujets, avec une clé que l'on peut reprendre. Un défaut partagé donne pourtant un argument à un concurrent, ou à un avocat. Certains secteurs ne s'y résoudront que si un tiers de confiance recueille les récits, comme la NASA le fait pour les pilotes.
 
+**« Et à la prochaine réorganisation ? »** C'est là que tout peut se défaire. Les noms changent, les budgets se referment, et chaque liaison perd son destinataire. Je ne connais pas de parade complète. J'en propose une modeste : aucun organigramme n'est signé tant que chaque objet de la carte n'a pas retrouvé un nom, et que l'ancien responsable n'a pas transmis au nouveau ses règles et leurs raisons.
+
 **« Et votre exemple, il prouve quoi ? »** Rien. Je l'ai inventé. Celui de Xerox est réel, mais il ne franchit pas la frontière entre les métiers. Ceux d'Amazon et de l'automobile la franchissent, mais leurs chiffres sont donnés par leurs promoteurs. Haier impressionne par le nombre, sans montrer la liaison. Je n'ai pas trouvé d'entreprise qui ait publié, avec sa méthode, la mesure de cette circulation d'un service à l'autre. Aucune partie de ce livre n'est plus exposée. Je la crois juste, et j'aimerais beaucoup lire les résultats de ceux qui l'essaieront.
 
 ## À essayer lundi {.unnumbered}

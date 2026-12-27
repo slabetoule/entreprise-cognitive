@@ -59,6 +59,13 @@ I therefore recommend a cell of five, with a tolerance of four to six.
 
 These are roles before they are positions. An evaluator or an operator can serve several cells; they cannot evaluate what they have built.
 
+| | Small company | Large company |
+|---|---|---|
+| **Business** | The head of the company or a manager | One person responsible per cell |
+| **Building** | One person and a contractor | Two people |
+| **Evaluation** | Someone from the business who has built nothing | One person, sometimes shared between cells |
+| **Operation** | Shared or entrusted to a third party | One person, sometimes shared between cells |
+
 Below four, a role or a backup is missing. That can be accepted for a few months of exploration, with no customer at the end. Above six, there must be a good reason: a heavily regulated field, several countries. From nine up, split.
 
 I owe the reader a clarification. I have found no study that compares, over several years and in real conditions, teams of three people equipped with agents and larger teams. Anyone who presents you with a proven ideal size is going too far, myself included. What you have just read is an argument. Its assumptions are on the table; you can contest them one by one.

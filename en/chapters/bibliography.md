@@ -1,5 +1,5 @@
 # Bibliography {.unnumbered}
-*As of the end of 2026. 327 entries, classified by theme, with the chapters in which they appear. The nature and limits of each source are given in the chapter notes. Titles are left in the language of the original, and some links lead to pages in French. When the original article is behind a paywall or out of print, the link leads to a catalog entry or to an article that gives an account of it.*
+*As of the end of 2026. 336 entries, classified by theme, with the chapters in which they appear. The nature and limits of each source are given in the chapter notes. Titles are left in the language of the original, and some links lead to pages in French. When the original article is behind a paywall or out of print, the link leads to a catalog entry or to an article that gives an account of it.*
 
 ## Organization, Knowledge, and the History of Productivity {.unnumbered}
 | Reference | Chapters |
@@ -275,6 +275,7 @@
 ## Security and Standards {.unnumbered}
 | Reference | Chapters |
 |------------------|---|
+| ANSSI, *Recommandations de sécurité pour un système d'IA générative*, April 29, 2024 ([link](https://cyber.gouv.fr/sites/default/files/document/Recommandations_de_s%C3%A9curit%C3%A9_pour_un_syst%C3%A8me_d_IA_g%C3%A9n%C3%A9rative.pdf)) | 17 |
 | ANSSI, *Référentiel Cyber France*, working version, March 17, 2026 ([link](https://cyber.gouv.fr/reglementation/cybersecurite-systemes-dinformation/directives-nis-nis2-et-dispositif-saiv/directive-nis-2/)) | 16 |
 | Anthropic, *Detecting and countering misuse of AI: September 2026*, September 10, 2026 ([link](https://www.anthropic.com/threat-intelligence-report-september-2026)) | 16 |
 | Australian Government and partner agencies, *Opportunities for AI in cyber defence*, 2026 ([link](https://www.cyber.gov.au/business-government/secure-design/artificial-intelligence/opportunities-for-ai-in-cyber-defence)) | 16 |
@@ -284,6 +285,7 @@
 | Debenedetti, Edoardo et al., *Defeating Prompt Injections by Design*, 2025 ([link](https://arxiv.org/abs/2503.18813)) | 16 |
 | Greshake, Kai et al., "Not what you've signed up for," 2023 ([link](https://arxiv.org/abs/2302.12173)) | 16 |
 | Hu et al., *Agentic Backdoors via Pretraining Poisoning*, 2026 ([link](https://arxiv.org/abs/2610.37741)) | 17 |
+| Interministerial Instruction no. 901 of January 28, 2015, presentation by ANSSI ([link](https://cyber.gouv.fr/reglementation/cybersecurite-systemes-dinformation/protection-information-sensible-diffusion-restreinte/instruction-interministerielle-n901/)) | 17 |
 | ISO/IEC 42001:2023 ([link](https://www.iso.org/standard/81230.html)) | 16 |
 | ISO/IEC TR 24027:2021 ([link](https://www.iso.org/standard/77607.html)) | 7 |
 | Kim, Minoo, Lampos, Vasileios, and Drayson, George, *Removing the Needle in the Haystack*, 2026 ([link](https://arxiv.org/abs/2610.00348)) | 17 |
@@ -309,16 +311,22 @@
 | *Clarifying Lawful Overseas Use of Data Act*, United States, 2018; analyses by Thiébaut Devergranne ([link](https://www.donneespersonnelles.fr/cloud-souverain)) | 4 |
 | Cour de cassation, social chamber, December 9, 2026, no. 24-22.856 ([link](https://www.dalloz-actualite.fr/document/soc-9-dec-2026-fs-b-n-24-22856)) | 13 |
 | Court of Justice of the European Union, December 7, 2023, *SCHUFA Holding (Scoring)*, C-634/21 ([link](https://curia.europa.eu/jcms/jcms/p1_4213241/fr)) | 8, 9 |
+| Decree no. 2026-209 of March 24, 2026 on the hosting of health data, from the French Ministry of Health ([link](https://sante.gouv.fr/actualites-presse/presse/communiques-de-presse/article/un-decret-renforce-les-obligations-des-hebergeurs-de-donnees-de-sante-en)) | 17 |
 | Défenseur des droits and CNIL, *Algorithmes : prévenir l'automatisation des discriminations*, 2020 ([link](https://www.cnil.fr/fr/algorithmes-et-discriminations-le-defenseur-des-droits-avec-la-cnil-appelle-une-mobilisation)) | 7 |
+| Direction générale des entreprises, guide to reporting network incidents, for operators ([link](https://www.entreprises.gouv.fr/files/files/Publications/2022/Guides/guide-operateurs-declaration-incidents-reseaux.pdf)) | 17 |
 | Éditions Tissot, *IA et recrutement : quelles obligations pour l'employeur ?*, 2026 ([link](https://www.editions-tissot.fr/guide/ia-recrutement-obligations-employeur)) | 7 |
+| European Commission, *Navigating the AI Act*, questions and answers, consulted at the end of 2026 ([link](https://digital-strategy.ec.europa.eu/fr/faqs/navigating-ai-act)) | 17 |
 | French Labor Code, Articles L. 1121-1, L. 1132-1, L. 1222-4, L. 1233-3, L. 2242-20, L. 2312-8 and L. 2312-38 ([link](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043975196)) | 2, 7, 13 |
 | French National Assembly, reply to written question no. 9017 ([link](https://questions.assemblee-nationale.fr/q17/17-9017QE.htm)) | 7 |
+| Haute Autorité de santé and CNIL, *IA en contexte de soins : accompagner le bon usage*, November 2026 ([link](https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf)) | 17 |
+| Law no. 2026-1234 of December 23, 2026 on the resilience of critical infrastructure and cybersecurity ([link](https://politique.pappers.fr/document/loi-n-2026-1234-23-decembre-2026-relative-resilience-infrastructures-critiques-renforcement-cybersecurite-1-JORFTEXT000055332485)) | 17 |
 | Paris Court of Appeal, judgment of May 21, 2026, RG 25/13232; [second judgment, RG 25/13234](https://www.courdecassation.fr/decision/6a0fed0dcdc6046d47888e35) ([link](https://www.doctrine.fr/d/CA/Paris/2026/CAPBE8A17DB86E5D339EB11)) | 13 |
 | Paris court (Tribunal judiciaire), February 10, 2026, no. 25/57412, and September 2, 2025, no. 25/53278 ([2025 order](https://www.labase-lextenso.fr/documents/standard/d-tj-de-paris-ref-2-sept-2025-n-25-53278-68f8cb3145823599178716.pdf)) ([link](https://www.labase-lextenso.fr/documents/standard/d-tj-paris-10-fevr-2026-n-2557412-69ca6e4317812368346731.pdf)) | 13 |
-| Regulation (EU) 2022/2554 (*DORA*) ([link](https://eur-lex.europa.eu/eli/reg/2022/2554/oj/fra)) | 4, 16 |
+| Regulation (EU) 2022/2554 (*DORA*) ([link](https://eur-lex.europa.eu/eli/reg/2022/2554/oj/fra)) | 4, 16, 17 |
 | Regulation (EU) 2023/2854 on data; analysis by Thiébaut Devergranne, March 2026 ([link](http://data.europa.eu/eli/reg/2023/2854/oj)) | 14, 20 |
-| Regulation (EU) 2024/1689 on artificial intelligence ([link](http://data.europa.eu/eli/reg/2024/1689/oj)) | 2, 9, 13, 20 |
+| Regulation (EU) 2024/1689 on artificial intelligence ([link](http://data.europa.eu/eli/reg/2024/1689/oj)) | 2, 9, 13, 17, 20 |
 | Regulation (EU) 2026/1744 of July 8, 2026, *Digital Omnibus on AI* ([link](http://data.europa.eu/eli/reg/2026/1744/oj)) | 2, 9, 20 |
+| Seban Avocats, analysis of the guide on AI in care settings, 2026 ([link](https://www.seban-associes.avocat.fr/e-sante-publication-dun-guide-de-bon-usage-de-lintelligence-artificielle-en-contexte-de-soins/)) | 17 |
 
 ## Social Dialogue in Europe {.unnumbered}
 | Reference | Chapters |
@@ -347,6 +355,7 @@
 | ECIPE, impact study of the *Cloud and AI Development Act*, October 2026, from *ITPro*, October 15, 2026 ([link](https://www.itpro.com/business/policy-and-legislation/eu-cant-afford-sovereign-cloud-research-claims)) | 17 |
 | ENISA, EUCS scheme page ([link](https://www.enisa.europa.eu/publications/eucs-cloud-services-scheme)) | 17 |
 | Epoch AI, entry "Mistral Bruyères-le-Châtel," November 27, 2026 ([link](https://epoch.ai/data/ai-data-centers/directory/mistral-bruyeres-le-chatel)) | Concl. |
+| European Central Bank, supervisory priorities, November 19, 2026 ([link](https://www.bankingsupervision.europa.eu/framework/supervisory-policy/html/ssm.supervisory_priorities202611.fr.html)) | 17 |
 | European Commission, OSOR, *Schleswig-Holstein's open source strategy: a year on* ([link](https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/schleswig-holsteins-open-source-strategy-year)) | 17 |
 | European Commission, press release IP/26/1708, July 30, 2026; EuroHPC ([link](https://digital-strategy.ec.europa.eu/en/news/eu-launches-ai-gigafactories-call-boost-europes-computing-capacity-and-unlock-more-eu30-billion)) | Concl. |
 | European Commission, proposal for a *Cloud and AI Development Act*, COM(2026) 502, June 3, 2026 ([link](https://digital-strategy.ec.europa.eu/en/library/proposal-cloud-and-ai-development-act-cada)) | 17, Concl. |

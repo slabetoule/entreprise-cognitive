@@ -1,5 +1,11 @@
 # Journal des versions
 
+## 5.14, fin 2026
+
+- Chapitre 17 : repères pour les secteurs surveillés (banque et assurance, santé, télécoms, défense), avec neuf références nouvelles.
+- Chapitre 9 : la peur de contredire, troisième explication d'un désaccord proche de zéro. Chapitre 11 : les rôles selon la taille de l'entreprise. Chapitre 18 : protéger les liaisons pendant une réorganisation.
+- Seconde annexe : une sixième feuille, « Les fils à tendre », et une question sur le doublement du prix avant de signer.
+
 ## 5.13, fin 2026
 
 - Cinq précisions, en français et en anglais : la préférence signée qui devient une règle (chapitre 7), le prix social d'un refus (chapitre 9), les rôles distingués des postes (chapitre 11), les mots que les services ne définissent pas de la même façon (chapitre 14), la durée de la première saison (chapitre 20).

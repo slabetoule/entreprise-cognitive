@@ -147,6 +147,8 @@ I had Hélène read this chapter. She does not exist, but she is in the habit of
 
 **"You're opening your doors to the whole world?"** To a few partners, on a few subjects, with a key that can be taken back. A shared defect nonetheless hands an argument to a competitor, or to a lawyer. Some industries will bring themselves to do it only if a trusted third party collects the accounts, as NASA does for pilots.
 
+**"And at the next reorganization?"** That is where everything can come undone. The names change, the budgets close up again, and every connection loses its recipient. I know of no complete defense. I propose a modest one: no organization chart is signed until every object on the map has a name again, and until the former person responsible has passed on to the new one their rules and the reasons for them.
+
 **"And your example, what does it prove?"** Nothing. I made it up. Xerox's is real, but it does not cross the border between trades. Those of Amazon and the automotive industry do cross it, but their figures are given by their promoters. Haier impresses by numbers, without showing the connection. I have found no company that has published, with its method, the measurement of this circulation from one department to another. No part of this book is more exposed. I believe it to be right, and I would very much like to read the results of those who try it.
 
 ## Try This on Monday {.unnumbered}

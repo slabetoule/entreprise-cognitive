@@ -42,7 +42,7 @@ Part Five sets them in motion. It opens with the chapter to which all the others
 
 Others are following a neighboring road. In *Révolution IA*, whose second edition appeared in October 2026, Pierre Matuchet, an executive at Adecco, also argues that models can be rented, and that whatever learns from your decisions must stay with you.³ We start from the same observation without looking in the same place. His question is about power: who arbitrates when agents work alongside teams? Mine is about passage: how does what one department has understood reach the one that needs it, and what remains of that knowledge on the day the provider falls silent?
 
-Every chapter ends the same way. I look for where I might be wrong, then I suggest something to try on Monday. A first appendix gathers these twenty-one actions, in the order in which I would take them. A second offers five worksheets to copy.
+Every chapter ends the same way. I look for where I might be wrong, then I suggest something to try on Monday. A first appendix gathers these twenty-one actions, in the order in which I would take them. A second offers six worksheets to copy.
 
 ## A Company That Does Not Exist {.unnumbered}
 You are about to meet Verdal. Let me warn you right away: **Verdal is an invention.** Its ten thousand employees, its chief executive, its complaints, and its troubles come out of my imagination. No real company hides behind it, and none of its figures proves anything at all.

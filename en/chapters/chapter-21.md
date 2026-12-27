@@ -38,7 +38,7 @@ There is also the slope that people do not climb back up. Barry Staw showed, as 
 ## Setting Tripwires {.unnumbered}
 Verdal let slip many opportunities to save itself, which at the time looked like details. Hence the need to decide *before* what will trigger the stop. In the heat of the action, it is too late: there is never any shortage of good reasons.
 
-I propose eight tripwires, to be set in the first month. The thresholds are mine. Change them if you like. Write them down.
+I propose eight tripwires, to be set in the first month. The thresholds are mine. Change them if you like. Write them down. The second appendix provides the sheet.
 
 | What is watched | The wire snaps when… | And then, without debate… |
 |---|---|---|

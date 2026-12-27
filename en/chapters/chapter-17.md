@@ -72,10 +72,32 @@ At the European level, the cloud services certification scheme has lost its sove
 
 And when a European player teams up with an American giant, read twice. In July 2026, Microsoft and Mistral strengthened their agreement: the former uses some of the latter's computing capacity in Europe, and distributes its models.¹⁷ Is it a victory or one more dependence? Both, no doubt. The useful question remains the same: if one of the two changes its mind, what do you have left?
 
-## The Blind Spot {.unnumbered}
-Behind the law, the cloud, and the models lie the chips. A single manufacturer dominates the market for AI processors; depending on the source and the scope, it is credited with 70% to 90% of sales.¹⁸ No company will free itself from this alone. Let us acknowledge it openly, without drawing from it an excuse to neglect what does depend on us. The conclusion will return to this, because this is where the matter becomes European.
+## If Your Sector Is Supervised {.unnumbered}
+In some trades, the power to leave is not a matter of wisdom. It is a question an inspector will ask. Here are a few landmarks for France, as of the end of 2026. They do not replace a lawyer.
 
-> **Box. And the planet?** To master your intelligence is also to know what it consumes. The International Energy Agency estimated the consumption of data centers at about 415 terawatt-hours in 2024, or 1.5% of the world's electricity, and forecast slightly more than double that in 2030.¹⁹ On the scale of a single question, the impact seems tiny: Mistral, in a study carried out with the consultancy Carbone 4 and reviewed by third parties, puts it at 1.14 grams of CO₂ equivalent and 45 milliliters of water for a one-page answer.²⁰ Both figures are true together. It is the number that weighs, and an agent asks a thousand questions when a human asks one. The budget of Chapter 16 is therefore an environmental measure too. Ask your providers for the data. Few will answer you, and their silence is information.
+| The sector | What is already required | What AI adds |
+|--------------|------------------------------|------------------------------|
+| **Banking, insurance** | Answering fully for one's IT providers, keeping the register of contracts, preparing the exit from critical services¹⁸ | Scoring an individual's creditworthiness, or pricing their life or health insurance, will be a high-risk use, regulated from December 2027¹⁹ |
+| **Health care** | A certified host, data stored within the European Economic Area, transfers outside it made public²⁰ | The caregiver remains responsible for their acts. Triaging patients in the emergency room counts as high risk |
+| **Telecoms** | Reporting serious incidents to the state. Since the law of December 23, 2026, having cybersecurity approved by top management²¹ | An agent in charge of the safety of critical digital infrastructure may count as high risk |
+| **Defense** | For information marked *Diffusion Restreinte* (restricted), an accredited system and approved encryption²² | No data at this level in a consumer assistant.²³ The military exemption in the AI regulation does not cover your other uses |
+
+Read the second column without the names of the sectors. Who answers for it? On whom do we depend? Where is the data? How do we leave? These are, give or take, the questions of this book. The supervised sector has no others. It must answer them in writing, on a date it does not choose.
+
+Three habits prepare for this, and none of them is waiting for a decree.
+
+**Enter the model in the register.** A model queried remotely is a provider, with its own suppliers behind it. If it came in through an option ticked in a piece of software, it is probably missing from your list.
+
+**Keep the proof as you work.** The sheet for each use, the reference cases, the date of the last shutdown trial: a file put together the day before the inspection is easy to recognize.
+
+**Plan the service without AI.** The French cybersecurity agency recommends it to everyone, and advises against letting an AI system carry out a critical action on the information system by itself.²³ In a hospital or a network, this page is read before the others.
+
+One trap remains, peculiar to well-run houses. A complete register can describe total dependence. The European Central Bank is not fooled: for 2027 it announces a targeted review of dependencies on cloud providers, and wants to know whether banks could restore their service.²⁴ **Compliance proves that you have answered. Only the trial proves that you can.**
+
+## The Blind Spot {.unnumbered}
+Behind the law, the cloud, and the models lie the chips. A single manufacturer dominates the market for AI processors; depending on the source and the scope, it is credited with 70% to 90% of sales.²⁵ No company will free itself from this alone. Let us acknowledge it openly, without drawing from it an excuse to neglect what does depend on us. The conclusion will return to this, because this is where the matter becomes European.
+
+> **Box. And the planet?** To master your intelligence is also to know what it consumes. The International Energy Agency estimated the consumption of data centers at about 415 terawatt-hours in 2024, or 1.5% of the world's electricity, and forecast slightly more than double that in 2030.²⁶ On the scale of a single question, the impact seems tiny: Mistral, in a study carried out with the consultancy Carbone 4 and reviewed by third parties, puts it at 1.14 grams of CO₂ equivalent and 45 milliliters of water for a one-page answer.²⁷ Both figures are true together. It is the number that weighs, and an agent asks a thousand questions when a human asks one. The budget of Chapter 16 is therefore an environmental measure too. Ask your providers for the data. Few will answer you, and their silence is information.
 
 ## The Exercise {.unnumbered}
 I end with what replaces all the clauses. Once a year, change models for real on a live service, for a day.
@@ -98,7 +120,7 @@ Of the four masteries, this is the only one that can be partly bought. It is als
 
 **Mastery can serve as a flag for retreat.** Some companies will deprive themselves of the best on principle, and will call that courage. A mediocre fallback imposed on every use is another way of growing weaker. We seek mastery to remain free to choose, including to choose foreign products.
 
-**Sovereignty is expensive, and I say so too quickly.** A Brussels think tank, ECIPE, puts at 115 billion euros over ten years the cost of the proposed regulation of June 2026 mentioned above. The study was funded by a trade association whose members include Amazon, Google, and Meta, and it leaves aside the value of security and autonomy.²¹ It nevertheless reminds us where the expense is hidden: more than two thirds of it in migrating and rewriting software. On the scale of a single company, the Belgian integrator ML6 advises against hosting a model for the sake of economy below a hundred million tokens a month, and sees no point in it except for control.²² That is why I reserve the fallback for vital decisions. Extended to everything, it would ruin the idea it serves.
+**Sovereignty is expensive, and I say so too quickly.** A Brussels think tank, ECIPE, puts at 115 billion euros over ten years the cost of the proposed regulation of June 2026 mentioned above. The study was funded by a trade association whose members include Amazon, Google, and Meta, and it leaves aside the value of security and autonomy.²⁸ It nevertheless reminds us where the expense is hidden: more than two thirds of it in migrating and rewriting software. On the scale of a single company, the Belgian integrator ML6 advises against hosting a model for the sake of economy below a hundred million tokens a month, and sees no point in it except for control.²⁹ That is why I reserve the fallback for vital decisions. Extended to everything, it would ruin the idea it serves.
 
 ## Try This on Monday {.unnumbered}
 Choose your most-used AI service. Imagine an email received this evening: "access suspended at midnight, duration unknown." Bring three people together for an hour and write down what you do, hour by hour, until Wednesday.
@@ -125,8 +147,15 @@ Put the sheet away. You have just drafted the first version of your sovereignty.
 15. *LeMagIT*, *ChannelNews*, and *IT Social*, September 2026: 12 providers and 27 qualified services, one provider's AI platform under review. Figures consistent with a reading of the ANSSI catalog dated September 15. AI offerings are announced on qualified infrastructure, which does not qualify the offering itself.
 16. ENISA, EUCS scheme page; European Commission, COM(2026) 502, June 3, 2026; analysis by Covington, June 11, 2026.
 17. Microsoft, press release of July 21, 2026; France 24, July 21, 2026.
-18. SOMO, *Nvidia's Investment Boom*, June 2026 (80% to 90% of discrete data center processors); hubfi.fr, June 2026, from Precedence Research (70.3% in 2025); *LeMagIT*, July 2026. The scopes differ.
-19. International Energy Agency, *Energy and AI*, 2025: 415 TWh in 2024, about 945 TWh in 2030 in the central scenario. All uses of data centers, not only AI.
-20. Mistral AI, *Our contribution to a global environmental standard for AI*, July 22, 2025, with Carbone 4 and Ademe; reviewed by Resilio and Hubblo. Answer of 400 tokens, excluding the user's device. A first approximation, according to its authors.
-21. ECIPE, impact study of the *Cloud and AI Development Act*, October 2026, funded by CCIA Europe, from *ITPro*, October 15, 2026, and NeoTeo, October 16, 2026. Middle scenario, 2027-2036; from 35.6 to 233 billion depending on the scope adopted. The Commission's high estimate is 18 billion.
-22. Jonas Braadbaart, *Why cheaper tokens isn't a good reason to own your LLMs*, ML6, July 3, 2026, updated on August 28. Orders of magnitude from a service provider.
+18. Regulation (EU) 2022/2554 (*DORA*), Articles 5 and 28: management bears "ultimate responsibility" for IT risk, and the entity remains "fully responsible" at all times despite its providers. Exit strategies concern critical or important functions. Legal review advised for this whole section.
+19. Regulation (EU) 2024/1689, Article 2 and Annex III, points 2 and 5; European Commission, *Navigating the AI Act*, page consulted at the end of 2026: obligations from December 2, 2027, for Annex III, and from August 2, 2028, for products already regulated, including medical devices. Detection of financial fraud is excluded from the point on credit. The exemption applies to systems designed exclusively for military, defense, or national security purposes.
+20. Decree no. 2026-209 of March 24, 2026, from the press release of the French Ministry of Health; location and transparency obligations applicable since September 26, 2026. Haute Autorité de santé and CNIL, *IA en contexte de soins : accompagner le bon usage*, November 2026, read in part, and analysis by the law firm Seban. This guide imposes no new obligations.
+21. French Postal and Electronic Communications Code, Articles L. 33-14 and D. 98-5, from the guide of the Direction générale des entreprises. Law no. 2026-1234 of December 23, 2026, on the resilience of critical infrastructure and cybersecurity, Articles 10, 11, and 16: an operator with at least fifty people is an "essential entity." Published on December 24; several implementing decrees are awaited.
+22. Interministerial Instruction no. 901 of January 28, 2015, from ANSSI's presentation; it also applies to companies that operate a system at this level. National defense secrets fall under other texts.
+23. ANSSI, *Recommandations de sécurité pour un système d'IA générative*, April 29, 2024, recommendations 9, 15, and 34. The guide is not binding in itself.
+24. European Central Bank, supervisory priorities, November 19, 2026.
+25. SOMO, *Nvidia's Investment Boom*, June 2026 (80% to 90% of discrete data center processors); hubfi.fr, June 2026, from Precedence Research (70.3% in 2025); *LeMagIT*, July 2026. The scopes differ.
+26. International Energy Agency, *Energy and AI*, 2025: 415 TWh in 2024, about 945 TWh in 2030 in the central scenario. All uses of data centers, not only AI.
+27. Mistral AI, *Our contribution to a global environmental standard for AI*, July 22, 2025, with Carbone 4 and Ademe; reviewed by Resilio and Hubblo. Answer of 400 tokens, excluding the user's device. A first approximation, according to its authors.
+28. ECIPE, impact study of the *Cloud and AI Development Act*, October 2026, funded by CCIA Europe, from *ITPro*, October 15, 2026, and NeoTeo, October 16, 2026. Middle scenario, 2027-2036; from 35.6 to 233 billion depending on the scope adopted. The Commission's high estimate is 18 billion.
+29. Jonas Braadbaart, *Why cheaper tokens isn't a good reason to own your LLMs*, ML6, July 3, 2026, updated on August 28. Orders of magnitude from a service provider.
