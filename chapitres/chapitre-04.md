@@ -108,7 +108,7 @@ Si la réponse est le nom d'un prestataire, vous avez trouvé un bail que person
 ---
 
 ### Notes {.unnumbered}
-1. C. K. Prahalad et Gary Hamel, « The Core Competence of the Corporation », *Harvard Business Review*, mai-juin 1990. En français, sur le choix des activités à externaliser et le poids du « cœur de métier » : Jérôme Barthélemy, « Comment réussir une opération d'externalisation », *Revue française de gestion*, n° 151, 2004, p. 9-30, étude auprès de quinze entreprises (résumé consulté). Le passage de Prahalad et Hamel n'a pas été contrôlé sur l'original.
+1. C. K. Prahalad et Gary Hamel, « The Core Competence of the Corporation », *Harvard Business Review*, mai-juin 1990. En français, sur le choix des activités à externaliser et le poids du « cœur de métier » : Jérôme Barthélemy, « Comment réussir une opération d'externalisation », *Revue française de gestion*, n° 151, 2004, p. 9-30, étude auprès de quinze entreprises (résumé consulté). Prahalad et Hamel : texte intégral à récupérer.
 2. *Clarifying Lawful Overseas Use of Data Act* (CLOUD Act), États-Unis, 2018 ; Thiébaut Devergranne, *Cloud souverain : le cadre juridique en 2026* et *SecNumCloud : qualification, référentiel 3.2 et immunité extraterritoriale*.
 3. Satya Nadella, « A frontier without an ecosystem is not stable », 14 juin 2026, d'après les extraits cités par *VentureBeat*, 15 juin 2026, et *Pure AI*, 17 juin 2026. Les deux articles soulignent que l'argument sert aussi la stratégie de Microsoft.
 4. *When a Chatbot Becomes an Export*, The Regulatory Review, 6 octobre 2026. Voir les notes de l'introduction. Les modèles suspendus sont ceux d'Anthropic.

@@ -1,5 +1,9 @@
 # Journal des versions
 
+## 5.12, fin 2026
+
+- Notes : les textes à récupérer dans leur version intégrale sont indiqués.
+
 ## 5.11, fin 2026
 
 - Notes : les rappels de travail sont remplacés par une mention claire quand une source n'a pas été lue dans son texte d'origine.

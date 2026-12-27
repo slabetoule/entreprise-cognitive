@@ -1,6 +1,6 @@
 # À propos de cette édition {.unnumbered}
 
-**Version 5.11, fin 2026.** Ce livre s'adresse à celles et ceux qui dirigent une organisation et veulent garder la maîtrise de son intelligence. Les faits qu'il cite vieilliront : il est donc mis à jour, et chaque version reste consultable.
+**Version 5.12, fin 2026.** Ce livre s'adresse à celles et ceux qui dirigent une organisation et veulent garder la maîtrise de son intelligence. Les faits qu'il cite vieilliront : il est donc mis à jour, et chaque version reste consultable.
 
 Verdal, l'entreprise que l'on suit de chapitre en chapitre, est fictive. Les cas documentés sont signalés et sourcés dans les notes.
 
@@ -12,4 +12,4 @@ Vous pouvez copier, traduire, adapter et vendre ce livre, à trois conditions : 
 
 ## Citer ce livre {.unnumbered}
 
-> Sylvain LABETOULE, *L'entreprise cognitive. Maîtriser son intelligence au temps des agents*, version 5.11, 2026, CC BY-SA 4.0.
+> Sylvain LABETOULE, *L'entreprise cognitive. Maîtriser son intelligence au temps des agents*, version 5.12, 2026, CC BY-SA 4.0.
