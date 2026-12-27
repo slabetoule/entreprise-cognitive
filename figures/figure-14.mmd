@@ -1,0 +1,8 @@
+flowchart LR
+    A["Gain annoncé"] --> B["moins<br/>fonctionnement"]
+    B --> C["moins<br/>vérification et erreurs"]
+    C --> D["fois la part<br/>vraiment absorbée"]
+    D --> E["Gain net"]
+    E --> F{"Supérieur au<br/>montant requis ?"}
+    F -->|"oui"| G["S'engager"]
+    F -->|"non"| H["Retravailler<br/>ou renoncer"]

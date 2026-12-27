@@ -1,0 +1,7 @@
+flowchart LR
+    A["Client"] -->|"signe"| B["Contrat"]
+    B -->|"couvre"| C["Boîtier"]
+    C -->|"appartient à"| D["Série"]
+    E["Incident"] -->|"touche"| C
+    F["Décision"] -->|"répond à"| E
+    G["Responsable"] -->|"signe"| F

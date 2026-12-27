@@ -1,0 +1,8 @@
+flowchart LR
+    A["Un service<br/>observe"] -->|"signal"| B["Une personne nommée<br/>doit répondre"]
+    B -->|"je change"| C["Règle modifiée,<br/>signée, datée"]
+    B -->|"je ne change pas"| D["Raison écrite"]
+    B -->|"désaccord de fond"| E["La direction<br/>arbitre"]
+    E --> C
+    E --> D
+    C -->|"trente jours"| A

@@ -1,0 +1,12 @@
+flowchart LR
+    D(["Demande"]) --> Q["Comprendre<br/><i>agent</i>"]
+    Q --> C["Réunir l'historique<br/><i>agent, lecture seule</i>"]
+    C --> E["Vérifier les droits<br/><i>programme</i>"]
+    E --> P["Proposer une réponse<br/><i>agent</i>"]
+    P --> V{"Contrôler<br/><i>programme et agent distinct</i>"}
+    V -->|"clair et annulable"| R["Agir<br/><i>agent</i>"]
+    V -->|"douteux ou sensible"| H["Trancher<br/><b>personne</b>"]
+    H --> R
+    H -->|"cas nouveau"| M["Changer la règle<br/><b>responsable</b>"]
+    M -.-> E
+    M -.-> V

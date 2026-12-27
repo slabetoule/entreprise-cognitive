@@ -1,0 +1,21 @@
+# Fabrique le livre et publie le site. Ne se lance qu'à la main, depuis l'onglet « Actions ».
+name: Publier le livre
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - run: quarto render
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _book
+      - uses: actions/deploy-pages@v4

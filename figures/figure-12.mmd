@@ -1,0 +1,7 @@
+flowchart LR
+    A["Qui demande ?<br/>avec quels droits ?"] --> M["Modèle<br/><i>peut se tromper,<br/>peut être trompé</i>"]
+    M --> B["Le résultat a-t-il<br/>la bonne forme ?"]
+    B --> C["Reste-t-il<br/>du budget ?"]
+    C --> D{"Peut-on<br/>annuler ?"}
+    D -->|"oui"| E["Agir"]
+    D -->|"non"| F["Une personne<br/>confirme"]
