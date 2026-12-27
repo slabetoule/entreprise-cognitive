@@ -1,5 +1,9 @@
 # Journal des versions
 
+## 5.15, fin 2026
+
+- Chapitre 17 : l'auteur rappelle qu'il n'est pas juriste et que les règles des secteurs surveillés évoluent vite.
+
 ## 5.14, fin 2026
 
 - Chapitre 17 : repères pour les secteurs surveillés (banque et assurance, santé, télécoms, défense), avec neuf références nouvelles.
