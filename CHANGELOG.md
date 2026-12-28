@@ -1,5 +1,9 @@
 # Journal des versions
 
+## 5.19, fin 2026
+
+- Conclusion réécrite : dix idées à retenir, puis une première décision. La pile européenne devient une partie distincte, « Pour aller plus loin », et le passage sur le matériel est clarifié.
+
 ## 5.18, fin 2026
 
 - Conclusion : l'énergie n'est plus présentée comme acquise ; le tableau et le texte disent la dépendance de l'Europe à l'uranium et aux métaux critiques. Trois références ajoutées.

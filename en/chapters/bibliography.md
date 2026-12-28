@@ -355,31 +355,31 @@
 | Anthropic, *Redeploying Fable 5*, June 30, 2026; Mayer Brown, *Commerce Department Extends Export Controls to Advanced AI Models*, June 30, 2026 ([link](https://www.anthropic.com/news/redeploying-fable-5)) | Intro |
 | Artificial Analysis, *Mistral 5 Flash scores 40 on the Intelligence Index*, December 17, 2026 ([link](https://artificialanalysis.ai/articles/mistral-5-flash-and-nano)) | 17 |
 | Braadbaart, Jonas, *Why cheaper tokens isn't a good reason to own your LLMs*, ML6, July 3, 2026 ([link](https://ml6.eu/en/blog/why-cheaper-tokens-isnt-a-good-reason-to-own-your-llms)) | 17 |
-| Covington, *The EU Cloud and AI Development Act in Depth*, June 11, 2026 ([link](https://www.insideglobaltech.com/2026/06/11/the-eu-cloud-and-ai-development-act-in-depth/)) | 17, Concl. |
+| Covington, *The EU Cloud and AI Development Act in Depth*, June 11, 2026 ([link](https://www.insideglobaltech.com/2026/06/11/the-eu-cloud-and-ai-development-act-in-depth/)) | 17, Further |
 | ECIPE, impact study of the *Cloud and AI Development Act*, October 2026, from *ITPro*, October 15, 2026 ([link](https://www.itpro.com/business/policy-and-legislation/eu-cant-afford-sovereign-cloud-research-claims)) | 17 |
 | ENISA, EUCS scheme page ([link](https://www.enisa.europa.eu/publications/eucs-cloud-services-scheme)) | 17 |
-| Epoch AI, entry "Mistral Bruyères-le-Châtel," November 27, 2026 ([link](https://epoch.ai/data/ai-data-centers/directory/mistral-bruyeres-le-chatel)) | Concl. |
-| Euratom Supply Agency, uranium market observatory, 2025 data ([link](https://euratom-supply.ec.europa.eu/activities/market-observatory_en)) | Concl. |
+| Epoch AI, entry "Mistral Bruyères-le-Châtel," November 27, 2026 ([link](https://epoch.ai/data/ai-data-centers/directory/mistral-bruyeres-le-chatel)) | Further |
+| Euratom Supply Agency, uranium market observatory, 2025 data ([link](https://euratom-supply.ec.europa.eu/activities/market-observatory_en)) | Further |
 | European Central Bank, supervisory priorities, November 19, 2026 ([link](https://www.bankingsupervision.europa.eu/framework/supervisory-policy/html/ssm.supervisory_priorities202611.fr.html)) | 17 |
 | European Commission, OSOR, *Schleswig-Holstein's open source strategy: a year on* ([link](https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/schleswig-holsteins-open-source-strategy-year)) | 17 |
-| European Commission, press release IP/26/1708, July 30, 2026; EuroHPC ([link](https://digital-strategy.ec.europa.eu/en/news/eu-launches-ai-gigafactories-call-boost-europes-computing-capacity-and-unlock-more-eu30-billion)) | Concl. |
-| European Commission, proposal for a *Cloud and AI Development Act*, COM(2026) 502, June 3, 2026 ([link](https://digital-strategy.ec.europa.eu/en/library/proposal-cloud-and-ai-development-act-cada)) | 17, Concl. |
-| European Court of Auditors, *Matières premières critiques pour la transition énergétique*, Special Report 04/2026, February 2026 ([link](https://www.eca.europa.eu/ECAPublications/SR-2026-04/SR-2026-04_FR.pdf)) | Concl. |
-| Eurostat, energy dependency rate of the European Union in 2024, March 18, 2026 ([link](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/wdn-20260318-1)) | Concl. |
+| European Commission, press release IP/26/1708, July 30, 2026; EuroHPC ([link](https://digital-strategy.ec.europa.eu/en/news/eu-launches-ai-gigafactories-call-boost-europes-computing-capacity-and-unlock-more-eu30-billion)) | Further |
+| European Commission, proposal for a *Cloud and AI Development Act*, COM(2026) 502, June 3, 2026 ([link](https://digital-strategy.ec.europa.eu/en/library/proposal-cloud-and-ai-development-act-cada)) | 17, Further |
+| European Court of Auditors, *Matières premières critiques pour la transition énergétique*, Special Report 04/2026, February 2026 ([link](https://www.eca.europa.eu/ECAPublications/SR-2026-04/SR-2026-04_FR.pdf)) | Further |
+| Eurostat, energy dependency rate of the European Union in 2024, March 18, 2026 ([link](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/wdn-20260318-1)) | Further |
 | Financial Stability Board, *Monitoring Adoption of Artificial Intelligence and Related Vulnerabilities in the Financial Sector*, October 10, 2025 ([link](https://www.fsb.org/uploads/P101025.pdf)) | 4 |
 | Harvey, *Harvey Tenet: Research Preview*, August 20, 2026 ([link](https://harvey.ai/en-US/blog/post-training-update-harvey-tenet)) | 17 |
 | *InfoWorld*, *Mistral 5 open-weight models put a $1B revenue gate on enterprise use*, December 18, 2026 ([link](https://www.infoworld.com/article/4263203/mistral-5-open-weight-models-put-a-1b-revenue-gate-on-enterprise-use.html)) | 17 |
 | International Energy Agency, *Energy and AI*, 2025 ([link](https://www.iea.org/reports/energy-and-ai/executive-summary)) | 17 |
-| Jon Peddie Research, *Europe builds its own AI server*, 2026 ([link](https://www.jonpeddie.com/news/europe-builds-its-own-ai-server/)) | Concl. |
+| Jon Peddie Research, *Europe builds its own AI server*, 2026 ([link](https://www.jonpeddie.com/news/europe-builds-its-own-ai-server/)) | Further |
 | Lagarde, Christine, speech to the European Systemic Risk Board, October 1, 2026 ([link](https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261001~cf3c630379.fr.html)) | Intro, 4 |
 | Laurelli, Olivier, *Anthropic : les fournisseurs de calcul financent leur client*, l0g, November 11, 2026 ([link](https://l0g.fr/posts/anthropic-financement-fournisseurs-ipo/)) | 4 |
 | *LeMagIT*, *ChannelNews* and *IT Social*, September 2026, on SecNumCloud ([link](https://www.channelnews.fr/secnumcloud-numspot-qualifie-son-offre-iaas-ovhcloud-son-cloud-public-158563)) | 17 |
 | Microsoft, press release of July 21, 2026, and France 24, July 21, 2026, on the agreement with Mistral ([link](https://news.microsoft.com/source/2026/07/21/microsoft-and-mistral-expand-strategic-partnership-to-give-enterprises-and-regulated-industries-frontier-ai-they-can-control/)) | 17 |
-| Mistral AI, *Mistral Large 4*, technical report, 2026 ([link](https://mistral.ai/fr/news/mistral-large-4-oss/)) | Concl. |
+| Mistral AI, *Mistral Large 4*, technical report, 2026 ([link](https://mistral.ai/fr/news/mistral-large-4-oss/)) | Further |
 | Mistral AI, *Our contribution to a global environmental standard for AI*, July 22, 2025 ([link](https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai)) | 17 |
-| RTE, *Réussir l'électrification de la France*, July 3, 2026 ([link](https://www.rte-france.com/actualites/2026-07-03-reussir-electrification-france)) | Concl. |
+| RTE, *Réussir l'électrification de la France*, July 3, 2026 ([link](https://www.rte-france.com/actualites/2026-07-03-reussir-electrification-france)) | Further |
 | Shamir, Afek, AI Frontiers, June 19, 2026 ([link](https://newsletter.ai-frontiers.org/p/what-export-controls-on-anthropics)) | Intro, 4 |
-| *SiliconANGLE*, on Mistral 5 Nano and Flash, December 17, 2026 ([link](https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/)) | 17, Concl. |
-| SiPearl and Axelera AI, press release of December 3, 2026 ([link](https://www.storagenewsletter.com/2026/12/07/europes-digital-sovereignty-sipearl-and-axelera-ai-launch-the-first-european-ai-dedicated-server/)) | Concl. |
+| *SiliconANGLE*, on Mistral 5 Nano and Flash, December 17, 2026 ([link](https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/)) | 17, Further |
+| SiPearl and Axelera AI, press release of December 3, 2026 ([link](https://www.storagenewsletter.com/2026/12/07/europes-digital-sovereignty-sipearl-and-axelera-ai-launch-the-first-european-ai-dedicated-server/)) | Further |
 | SOMO, *Nvidia's Investment Boom*, June 2026; hubfi.fr, June 2026 ([link](https://www.somo.nl/nvidias-investment-boom/)) | 17 |
 | *When a Chatbot Becomes an Export*, The Regulatory Review, October 6, 2026 ([link](https://www.theregreview.org/2026/10/06/oktenli-when-a-chatbot-becomes-an-export/)) | Intro, 4 |

@@ -6,7 +6,7 @@ lang: en
 
 book:
   title: "The Cognitive Enterprise"
-  subtitle: "Mastering Your Own Intelligence in the Age of Agents. Version 5.18, end of 2026"
+  subtitle: "Mastering Your Own Intelligence in the Age of Agents. Version 5.19, end of 2026"
   author: "Sylvain LABETOULE"
   downloads: [pdf, epub, docx]
   search: true
@@ -57,6 +57,7 @@ book:
         - chapters/chapter-20.md
         - chapters/chapter-21.md
     - chapters/conclusion.md
+    - chapters/going-further.md
     - chapters/appendix-steps.md
     - chapters/appendix-worksheets.md
     - chapters/bibliography.md

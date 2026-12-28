@@ -8,7 +8,7 @@ language:
 
 book:
   title: "L'entreprise cognitive"
-  subtitle: "Maîtriser son intelligence au temps des agents. Version 5.18, fin 2026"
+  subtitle: "Maîtriser son intelligence au temps des agents. Version 5.19, fin 2026"
   author: "Sylvain LABETOULE"
   downloads: [pdf, epub, docx]
   search: true
@@ -59,6 +59,7 @@ book:
         - chapitres/chapitre-20.md
         - chapitres/chapitre-21.md
     - chapitres/conclusion-pile-europeenne.md
+    - chapitres/pour-aller-plus-loin.md
     - chapitres/annexe-gestes.md
     - chapitres/annexe-outils.md
     - chapitres/bibliographie.md
