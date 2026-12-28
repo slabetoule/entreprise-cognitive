@@ -1,5 +1,5 @@
 # Bibliographie du livre {.unnumbered}
-*État à fin 2026. 336 entrées, classées par thème, avec les chapitres où elles apparaissent. La nature et les limites de chaque source figurent dans les notes de chapitre. Quand l'article d'origine est payant ou épuisé, le lien mène à une notice ou à un article qui en rend compte.*
+*État à fin 2026. 340 entrées, classées par thème, avec les chapitres où elles apparaissent. La nature et les limites de chaque source figurent dans les notes de chapitre. Quand l'article d'origine est payant ou épuisé, le lien mène à une notice ou à un article qui en rend compte.*
 
 ## Organisation, savoir et histoire de la productivité {.unnumbered}
 | Référence | Chapitres |
@@ -120,6 +120,7 @@
 | Bastani, Hamsa, et al., « Generative AI without guardrails can harm learning », *PNAS*, 2025 ([lien](https://doi.org/10.1073/pnas.2422633122)) | 12 |
 | Bayer, *Dynamic Shared Ownership* ; Project Management Institute, *Building Bayer for the Future* ([lien](https://www.bayer.com/en/strategy/dynamic-shared-ownership)) | 12 |
 | Beane, Matt, « Shadow Learning », *Administrative Science Quarterly*, 2018 ([lien](https://digitaleconomy.stanford.edu/publication/shadow-learning-building-robotic-surgical-skill-when-approved-means-fail/)) | 12 |
+| Bjork, Elizabeth L., et Bjork, Robert A., « Making Things Hard on Yourself, But in a Good Way », *Psychology and the Real World*, 2011, p. 55-64 ([lien](https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf)) | 12 |
 | BlackFog, enquête sur les outils d'IA non autorisés, 27 janvier 2026 ([lien](https://www.blackfog.com/?p=67688)) | 2 |
 | Block, annonce du 26 février 2026, *The Block* et *Fortune*, 17 avril 2026 ; Dorsey, Jack, et Botha, Roelof, *From Hierarchy to Intelligence*, 31 mars 2026 ([lien](https://fortune.com/2026/04/17/twitter-cofounder-block-ceo-jack-dorsey-thought-process-laid-off-40-staff-ai/)) | 11, 12 |
 | Brooks, Frederick P., *The Mythical Man-Month*, Addison-Wesley, 1975 ([lien](https://openlibrary.org/books/OL5044740M)) | 11 |
@@ -137,7 +138,9 @@
 | Imas, Alex, Koh, Andrew, et Legg, Shane, *Organizing Intelligence*, Google DeepMind, 29 octobre 2026 ([lien](https://arxiv.org/abs/2611.05417)) | 11 |
 | *Information Age*, sur la Commonwealth Bank, 21 août 2025 ([lien](https://ia.acs.org.au/article/2025/cba-reverses-ai-driven-job-cuts--admits--error-.html)) | 11 |
 | Ju, Harang, et Aral, Sinan, *Collaborating with AI Agents*, version d'octobre 2026 ([lien](https://arxiv.org/abs/2503.18238)) | 11 |
+| Kestin, Greg, et al., « AI tutoring outperforms in-class active learning », *Scientific Reports*, vol. 15, 17458, 2025 ([lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/)) | 12 |
 | Kim, Hyunjin, et Koning, Rembrand, *AI-Native Firms*, INSEAD, document de travail 2026/46/STR, juillet 2026 ([lien](https://www.insead.edu/faculty-research/publications/working-papers/ai-native-firms)) | 11, 12 |
+| Kirschner, Paul A., Sweller, John, et Clark, Richard E., « Why Minimal Guidance During Instruction Does Not Work », *Educational Psychologist*, vol. 41, n° 2, 2006, p. 75-86 ([lien](https://www.aft.org/sites/default/files/GuidedInstruction.pdf)) | 12 |
 | Lambert, Peter John, et Schindler, Yannick, *The broken ladder: AI, remote work, and early-career hiring*, CEP Discussion Paper 2193, London School of Economics, juin 2026 ([lien](https://cep.lse.ac.uk/pubs/download/dp2193.pdf)) | 12 |
 | Lovett, Nolan, « The Tragedy of the Cognitive Commons », *Human Resource Development Review*, 2026 ([lien](https://doi.org/10.1177/15344843261470602)) | 12 |
 | Mao, Andrew, Mason, Winter, Suri, Siddharth, et Watts, Duncan J., « An Experimental Study of Team Size and Performance on a Complex Task », *PLoS ONE*, vol. 11, n° 4, 2016 ([lien](https://pmc.ncbi.nlm.nih.gov/articles/PMC4833429/)) | 11 |
@@ -146,6 +149,7 @@
 | Palladino, Marco G., et al., « IA générative : les premiers changements du marché du travail sur les jeunes », Banque de France, billet n° 463, 8 octobre 2026 ([lien](https://www.banque-france.fr/fr/publications-et-statistiques/publications/ia-generative-les-premiers-changements-du-marche-du-travail-sur-les-jeunes)) | 12 |
 | ServiceNow, article sur les 9 % d'entreprises aux processus autonomes, 30 juin 2026 ([lien](https://www.servicenow.com/workflow/ai/using-ai-9-percent-problem.html)) | 1 |
 | Shen, Judy Hanwen, et Tamkin, Alex, *How AI Impacts Skill Formation*, 2026 ([lien](https://arxiv.org/abs/2601.20245)) | 12 |
+| Sinha, Tanmay, et Kapur, Manu, « When Problem Solving Followed by Instruction Works: Evidence for Productive Failure », *Review of Educational Research*, 2021, p. 761-798 ([lien](https://doi.org/10.3102/00346543211019105)) | 12 |
 | Staats, Bradley R., Milkman, Katherine L., et Fox, Craig R., « The team scaling fallacy », *Organizational Behavior and Human Decision Processes*, vol. 118, n° 2, 2012, p. 132-142 ([lien](https://doi.org/10.1016/j.obhdp.2012.03.002)) | 11 |
 | Technext, 19 mars 2026, sur les réembauches chez Block ([lien](https://technext24.com/2026/03/19/block-rehires-part-4000-staff-laid-off/)) | 11 |
 | « The power of number 4.6 », *Fortune*, 12 juin 2006, d'après Hackman et Vidmar, 1970 ([lien](https://money.cnn.com/magazines/fortune/fortune_archive/2006/06/12/8379238/index.htm)) | 11 |

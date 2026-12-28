@@ -1,5 +1,9 @@
 # Journal des versions
 
+## 5.17, fin 2026
+
+- Chapitre 12 : nouvelle section « Il faut de la friction » (apprendre demande un effort, et quelqu'un à côté, personne ou machine), avec son objection. Quatre références ajoutées.
+
 ## 5.16, fin 2026
 
 - Introduction : la définition de l'entreprise cognitive remonte au début du texte, résumée en deux mots, mémoire et décision.
