@@ -10,13 +10,17 @@ No company will pay off this mortgage alone. It is the business of a continent. 
 ## Five Floors, Five States of Progress {.unnumbered}
 | Floor | What exists or is being prepared | What is still missing |
 |---|---|---|
-| **Energy** | France exported about 100 terawatt-hours in 2025, and its electricity is 95% carbon-free.¹ | Grid connection. More than 200 industrial projects of all kinds are waiting for a high-voltage link.¹ |
+| **Energy** | France exported about 100 terawatt-hours in 2025, and its electricity is 95% carbon-free.¹ | Raw materials, uranium and critical metals, almost all of them imported. And grid connection: more than 200 industrial projects of all kinds are waiting for a high-voltage link.¹ |
 | **Data centers** | A European call for tenders for up to seven "gigafactories," with up to 10 billion euros of public money.² A Mistral site in service near Paris.³ | Time. Bids are due on December 30, 2026, and February 4, 2027, after a postponement.² |
 | **Hardware** | A first server combining a processor from SiPearl and an accelerator from Axelera, announced in December 2026.⁴ | Power and manufacturing. The processor is etched in Taiwan.⁵ |
 | **Cloud** | Qualified offerings in France, and a proposed regulation that would rank services on four levels of sovereignty.⁶ | The market. European providers' share went from about 29% in 2017 to 15% in 2022.⁷ The regulation has not been passed. |
 | **Models** | Open-weight models from Mistral, among the best in their category (Chapter 17). | The number of players: the floor rests mainly on one company. The initial training of the most recent models was carried out with Nvidia.⁸ |
 
-Read from top to bottom, this table has the shape of a hollow. Europe has a firm hold on both ends, energy and models. It is fragile in the middle, and above all on hardware. Mistral's site shows this well: it is in France, a French company operates it, and its processors come from Nvidia. Yet the same company has pretrained, near Paris, a model with a trillion parameters.⁹ The brick that was hardest to imagine therefore already exists.
+Read from top to bottom, this table has the shape of a hollow. Europe is better placed at both ends, energy and models, than in the middle, where hardware above all makes it fragile. Mistral's site shows this well: it is in France, a French company operates it, and its processors come from Nvidia. Yet the same company has pretrained, near Paris, a model with a trillion parameters.⁹ The brick that was hardest to imagine therefore already exists.
+
+Better placed does not mean safe. Across all forms of energy, the Union imports 57% of what it consumes.¹⁰ Its electricity is in a better position, but producing power is not the same as owning what it takes to produce it. In 2025, the natural uranium delivered to its plants came entirely from abroad, nearly three quarters of it from Canada, Kazakhstan, and Russia.¹¹ Wind and sun are not imported; the metals in wind turbines, batteries, and grids are. For ten critical raw materials, Europe's dependence is total, and rare earths are refined mostly in China.¹²
+
+Beneath the first floor, then, there is a basement, and Europe owns only a small part of it. It can at least build up reserves there. Its power companies keep enough uranium to reload their reactors more than three times on average: that is a fallback, in the sense this book gives the word. It does not abolish dependence; it buys the time to decide.
 
 **A stack is only as sovereign as its weakest floor.** A European cloud filled with foreign chips protects your data from foreign curiosity. It does not protect your ability to produce.
 
@@ -28,7 +32,7 @@ Now, these models call for more frugal hardware, the very type of accelerator th
 ## What a Company Can Do {.unnumbered}
 A stack is born of orders, not of speeches. Five moves are within the reach of a large company, and often of a medium-sized one.
 
-1. **Draw up the map of its five floors.** For each one: who supplies it, under what law, and how long would you last without it?
+1. **Draw up the map of its five floors.** For each one: who supplies it, with what materials, under what law, and how long would you last without it?
 2. **Reserve one real use for European hardware and models.** Just one, measured with your own cases, published even if it disappoints.
 3. **Write its applications so that floors can be changed.** Software that works on only one brand of chip has already chosen for you.
 4. **Buy together.** A fallback shared among companies in the same industry costs each of them less, and gives the supplier a reason to exist.
@@ -78,3 +82,6 @@ A company's intelligence cannot be rented. It is written down, it is exercised, 
 7. European Commission estimate, cited by Covington, June 11, 2026.
 8. *SiliconANGLE*, December 17, 2026. Large companies must also sign a license agreement: see Chapter 17.
 9. Mistral AI, *Mistral Large 4*, technical report, 2026: pretraining on 3,840 Nvidia GB200 processors, in a Mistral data center near Paris, which the report does not name. Weights published on October 29, 2026.
+10. Eurostat, March 18, 2026: energy dependency rate of the Union, all forms of energy combined, in 2024.
+11. Euratom Supply Agency, market observatory, 2025 data: Canada 36.7%, Kazakhstan 20.3%, Russia 16%, no deliveries of European origin. Inventories cover more than three reactor reloads on average.
+12. European Court of Auditors, *Critical raw materials for the energy transition*, Special Report 04/2026, February 2026. The Court considers the available data unreliable: these orders of magnitude should therefore be handled with care.

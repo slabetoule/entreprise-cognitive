@@ -1,5 +1,9 @@
 # Journal des versions
 
+## 5.18, fin 2026
+
+- Conclusion : l'énergie n'est plus présentée comme acquise ; le tableau et le texte disent la dépendance de l'Europe à l'uranium et aux métaux critiques. Trois références ajoutées.
+
 ## 5.17, fin 2026
 
 - Chapitre 12 : nouvelle section « Il faut de la friction » (apprendre demande un effort, et quelqu'un à côté, personne ou machine), avec son objection. Quatre références ajoutées.

@@ -1,5 +1,5 @@
 # Bibliography {.unnumbered}
-*As of the end of 2026. 340 entries, classified by theme, with the chapters in which they appear. The nature and limits of each source are given in the chapter notes. Titles are left in the language of the original, and some links lead to pages in French. When the original article is behind a paywall or out of print, the link leads to a catalog entry or to an article that gives an account of it.*
+*As of the end of 2026. 343 entries, classified by theme, with the chapters in which they appear. The nature and limits of each source are given in the chapter notes. Titles are left in the language of the original, and some links lead to pages in French. When the original article is behind a paywall or out of print, the link leads to a catalog entry or to an article that gives an account of it.*
 
 ## Organization, Knowledge, and the History of Productivity {.unnumbered}
 | Reference | Chapters |
@@ -359,10 +359,13 @@
 | ECIPE, impact study of the *Cloud and AI Development Act*, October 2026, from *ITPro*, October 15, 2026 ([link](https://www.itpro.com/business/policy-and-legislation/eu-cant-afford-sovereign-cloud-research-claims)) | 17 |
 | ENISA, EUCS scheme page ([link](https://www.enisa.europa.eu/publications/eucs-cloud-services-scheme)) | 17 |
 | Epoch AI, entry "Mistral Bruyères-le-Châtel," November 27, 2026 ([link](https://epoch.ai/data/ai-data-centers/directory/mistral-bruyeres-le-chatel)) | Concl. |
+| Euratom Supply Agency, uranium market observatory, 2025 data ([link](https://euratom-supply.ec.europa.eu/activities/market-observatory_en)) | Concl. |
 | European Central Bank, supervisory priorities, November 19, 2026 ([link](https://www.bankingsupervision.europa.eu/framework/supervisory-policy/html/ssm.supervisory_priorities202611.fr.html)) | 17 |
 | European Commission, OSOR, *Schleswig-Holstein's open source strategy: a year on* ([link](https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/schleswig-holsteins-open-source-strategy-year)) | 17 |
 | European Commission, press release IP/26/1708, July 30, 2026; EuroHPC ([link](https://digital-strategy.ec.europa.eu/en/news/eu-launches-ai-gigafactories-call-boost-europes-computing-capacity-and-unlock-more-eu30-billion)) | Concl. |
 | European Commission, proposal for a *Cloud and AI Development Act*, COM(2026) 502, June 3, 2026 ([link](https://digital-strategy.ec.europa.eu/en/library/proposal-cloud-and-ai-development-act-cada)) | 17, Concl. |
+| European Court of Auditors, *Matières premières critiques pour la transition énergétique*, Special Report 04/2026, February 2026 ([link](https://www.eca.europa.eu/ECAPublications/SR-2026-04/SR-2026-04_FR.pdf)) | Concl. |
+| Eurostat, energy dependency rate of the European Union in 2024, March 18, 2026 ([link](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/wdn-20260318-1)) | Concl. |
 | Financial Stability Board, *Monitoring Adoption of Artificial Intelligence and Related Vulnerabilities in the Financial Sector*, October 10, 2025 ([link](https://www.fsb.org/uploads/P101025.pdf)) | 4 |
 | Harvey, *Harvey Tenet: Research Preview*, August 20, 2026 ([link](https://harvey.ai/en-US/blog/post-training-update-harvey-tenet)) | 17 |
 | *InfoWorld*, *Mistral 5 open-weight models put a $1B revenue gate on enterprise use*, December 18, 2026 ([link](https://www.infoworld.com/article/4263203/mistral-5-open-weight-models-put-a-1b-revenue-gate-on-enterprise-use.html)) | 17 |

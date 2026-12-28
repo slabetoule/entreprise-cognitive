@@ -1,5 +1,5 @@
 # Bibliographie du livre {.unnumbered}
-*État à fin 2026. 340 entrées, classées par thème, avec les chapitres où elles apparaissent. La nature et les limites de chaque source figurent dans les notes de chapitre. Quand l'article d'origine est payant ou épuisé, le lien mène à une notice ou à un article qui en rend compte.*
+*État à fin 2026. 343 entrées, classées par thème, avec les chapitres où elles apparaissent. La nature et les limites de chaque source figurent dans les notes de chapitre. Quand l'article d'origine est payant ou épuisé, le lien mène à une notice ou à un article qui en rend compte.*
 
 ## Organisation, savoir et histoire de la productivité {.unnumbered}
 | Référence | Chapitres |
@@ -352,6 +352,7 @@
 ## Souveraineté, énergie et pile européenne {.unnumbered}
 | Référence | Chapitres |
 |------------------|---|
+| Agence d'approvisionnement d'Euratom, observatoire du marché de l'uranium, données 2025 ([lien](https://euratom-supply.ec.europa.eu/activities/market-observatory_en)) | Concl. |
 | Agence internationale de l'énergie, *Energy and AI*, 2025 ([lien](https://www.iea.org/reports/energy-and-ai/executive-summary)) | 17 |
 | Anthropic, *Redeploying Fable 5*, 30 juin 2026 ; Mayer Brown, *Commerce Department Extends Export Controls to Advanced AI Models*, 30 juin 2026 ([lien](https://www.anthropic.com/news/redeploying-fable-5)) | Intro |
 | Artificial Analysis, *Mistral 5 Flash scores 40 on the Intelligence Index*, 17 décembre 2026 ([lien](https://artificialanalysis.ai/articles/mistral-5-flash-and-nano)) | 17 |
@@ -361,10 +362,12 @@
 | Commission européenne, OSOR, *Schleswig-Holstein's open source strategy: a year on* ([lien](https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/schleswig-holsteins-open-source-strategy-year)) | 17 |
 | Commission européenne, proposition de *Cloud and AI Development Act*, COM(2026) 502, 3 juin 2026 ([lien](https://digital-strategy.ec.europa.eu/en/library/proposal-cloud-and-ai-development-act-cada)) | 17, Concl. |
 | Conseil de stabilité financière, *Monitoring Adoption of Artificial Intelligence and Related Vulnerabilities in the Financial Sector*, 10 octobre 2025 ([lien](https://www.fsb.org/uploads/P101025.pdf)) | 4 |
+| Cour des comptes européenne, *Matières premières critiques pour la transition énergétique*, rapport spécial 04/2026, février 2026 ([lien](https://www.eca.europa.eu/ECAPublications/SR-2026-04/SR-2026-04_FR.pdf)) | Concl. |
 | Covington, *The EU Cloud and AI Development Act in Depth*, 11 juin 2026 ([lien](https://www.insideglobaltech.com/2026/06/11/the-eu-cloud-and-ai-development-act-in-depth/)) | 17, Concl. |
 | ECIPE, étude d'impact du *Cloud and AI Development Act*, octobre 2026, d'après *ITPro*, 15 octobre 2026 ([lien](https://www.itpro.com/business/policy-and-legislation/eu-cant-afford-sovereign-cloud-research-claims)) | 17 |
 | ENISA, page du schéma EUCS ([lien](https://www.enisa.europa.eu/publications/eucs-cloud-services-scheme)) | 17 |
 | Epoch AI, fiche « Mistral Bruyères-le-Châtel », 27 novembre 2026 ([lien](https://epoch.ai/data/ai-data-centers/directory/mistral-bruyeres-le-chatel)) | Concl. |
+| Eurostat, taux de dépendance énergétique de l'Union européenne en 2024, 18 mars 2026 ([lien](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/wdn-20260318-1)) | Concl. |
 | Harvey, *Harvey Tenet: Research Preview*, 20 août 2026 ([lien](https://harvey.ai/en-US/blog/post-training-update-harvey-tenet)) | 17 |
 | *InfoWorld*, *Mistral 5 open-weight models put a $1B revenue gate on enterprise use*, 18 décembre 2026 ([lien](https://www.infoworld.com/article/4263203/mistral-5-open-weight-models-put-a-1b-revenue-gate-on-enterprise-use.html)) | 17 |
 | Jon Peddie Research, *Europe builds its own AI server*, 2026 ([lien](https://www.jonpeddie.com/news/europe-builds-its-own-ai-server/)) | Concl. |

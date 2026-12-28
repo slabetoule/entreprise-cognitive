@@ -10,13 +10,17 @@ Aucune entreprise ne lèvera seule cette hypothèque. L'affaire est celle d'un c
 ## Cinq étages, cinq états d'avancement {.unnumbered}
 | Étage | Ce qui existe ou se prépare | Ce qui manque encore |
 |---|---|---|
-| **Énergie** | La France a exporté environ 100 térawattheures en 2025, et son électricité est décarbonée à 95 %.¹ | Le raccordement. Plus de 200 projets industriels de toute nature attendent une liaison à haute tension.¹ |
+| **Énergie** | La France a exporté environ 100 térawattheures en 2025, et son électricité est décarbonée à 95 %.¹ | Les matières premières, uranium et métaux critiques, presque toutes importées. Et le raccordement : plus de 200 projets industriels de toute nature attendent une liaison à haute tension.¹ |
 | **Centres de données** | Un appel d'offres européen pour sept « gigafactories » au plus, avec jusqu'à 10 milliards d'euros publics.² Un site de Mistral en service près de Paris.³ | Le temps. Les offres sont attendues le 30 décembre 2026 et le 4 février 2027, après report.² |
 | **Matériel** | Un premier serveur associant un processeur de SiPearl et un accélérateur d'Axelera, annoncé en décembre 2026.⁴ | La puissance et la fabrication. Le processeur est gravé à Taïwan.⁵ |
 | **Cloud** | Des offres qualifiées en France, et une proposition de règlement qui classerait les services selon quatre niveaux de souveraineté.⁶ | Le marché. La part des fournisseurs européens est passée d'environ 29 % en 2017 à 15 % en 2022.⁷ Le règlement n'est pas voté. |
 | **Modèles** | Des modèles à poids ouverts de Mistral, parmi les meilleurs de leur catégorie (chapitre 17). | Le nombre d'acteurs : l'étage repose surtout sur une entreprise. L'apprentissage initial des plus récents a été mené avec Nvidia.⁸ |
 
-Lu de haut en bas, ce tableau a la forme d'un creux. L'Europe tient bien les deux extrémités, l'énergie et les modèles. Elle est fragile au milieu, et surtout sur le matériel. Le site de Mistral le montre bien : il est en France, une entreprise française l'exploite, et ses processeurs viennent de Nvidia. La même entreprise a pourtant préentraîné près de Paris un modèle de mille milliards de paramètres.⁹ La brique la plus difficile à imaginer existe donc déjà.
+Lu de haut en bas, ce tableau a la forme d'un creux. L'Europe est mieux placée aux deux extrémités, l'énergie et les modèles, qu'au milieu, où le matériel surtout la fragilise. Le site de Mistral le montre bien : il est en France, une entreprise française l'exploite, et ses processeurs viennent de Nvidia. La même entreprise a pourtant préentraîné près de Paris un modèle de mille milliards de paramètres.⁹ La brique la plus difficile à imaginer existe donc déjà.
+
+Mieux placée ne veut pas dire à l'abri. Toutes énergies confondues, l'Union importe 57 % de ce qu'elle consomme.¹⁰ Son électricité est en meilleure posture, mais produire du courant n'est pas posséder de quoi le produire. En 2025, l'uranium naturel livré à ses centrales venait entièrement de l'étranger, dont près des trois quarts du Canada, du Kazakhstan et de la Russie.¹¹ Le vent et le soleil ne s'importent pas ; les métaux des éoliennes, des batteries et des réseaux, si. Pour dix matières premières critiques, la dépendance européenne est totale, et le raffinage des terres rares se fait surtout en Chine.¹²
+
+Sous le premier étage, il y a donc un sous-sol, et l'Europe n'en possède qu'une faible part. Elle peut du moins y constituer des réserves. Ses électriciens gardent assez d'uranium pour recharger leurs réacteurs plus de trois fois en moyenne : c'est un relais, au sens où ce livre l'entend. Il n'abolit pas la dépendance, il donne le temps de décider.
 
 **Une pile n'est souveraine qu'à hauteur de son étage le plus faible.** Un cloud européen rempli de puces étrangères protège vos données d'une curiosité étrangère. Il ne protège pas votre capacité de production.
 
@@ -28,7 +32,7 @@ Or ces modèles demandent du matériel plus sobre, le type même d'accélérateu
 ## Ce qu'une entreprise peut faire {.unnumbered}
 Une pile naît de commandes, non de discours. Cinq gestes sont à la portée d'une grande entreprise, et souvent d'une moyenne.
 
-1. **Dresser la carte de ses cinq étages.** Pour chacun : qui fournit, sous quel droit, et combien de temps tiendriez-vous sans lui ?
+1. **Dresser la carte de ses cinq étages.** Pour chacun : qui fournit, avec quelles matières, sous quel droit, et combien de temps tiendriez-vous sans lui ?
 2. **Réserver un usage réel au matériel et aux modèles européens.** Un seul, mesuré avec vos propres cas, publié même s'il déçoit.
 3. **Écrire ses applications pour pouvoir changer d'étage.** Un logiciel qui ne fonctionne que sur une marque de puce a déjà choisi pour vous.
 4. **Acheter à plusieurs.** Un relais mutualisé entre entreprises d'un même secteur coûte moins cher à chacune, et donne au fournisseur une raison d'exister.
@@ -78,3 +82,6 @@ L'intelligence d'une entreprise ne se loue pas. Elle s'écrit, elle s'exerce, et
 7. Estimation de la Commission européenne, citée par Covington, 11 juin 2026.
 8. *SiliconANGLE*, 17 décembre 2026. Les grandes entreprises doivent aussi signer un accord de licence : voir le chapitre 17.
 9. Mistral AI, *Mistral Large 4*, rapport technique, 2026 : préentraînement sur 3 840 processeurs Nvidia GB200, dans un centre de données de Mistral près de Paris, que le rapport ne nomme pas. Poids publiés le 29 octobre 2026.
+10. Eurostat, 18 mars 2026 : taux de dépendance énergétique de l'Union, toutes énergies confondues, en 2024.
+11. Agence d'approvisionnement d'Euratom, observatoire du marché, données 2025 : Canada 36,7 %, Kazakhstan 20,3 %, Russie 16 %, aucune livraison d'origine européenne. Les stocks couvrent en moyenne plus de trois rechargements de réacteur.
+12. Cour des comptes européenne, *Matières premières critiques pour la transition énergétique*, rapport spécial 04/2026, février 2026. La Cour juge peu fiables les données disponibles : ces ordres de grandeur sont donc à manier avec prudence.
