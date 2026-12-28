@@ -5,6 +5,8 @@ Pour la plupart des utilisateurs, l'épisode a duré moins de trois semaines. Im
 
 De là vient la première idée de ce livre : **une entreprise doit maîtriser son intelligence. Celle qui la loue asservit ses décisions à quelqu'un d'autre.** C'est une question de survie avant d'être une question de performance. Et lorsque toutes louent aux mêmes, le péril cesse d'être celui d'une entreprise pour devenir celui d'une économie.
 
+L'intelligence d'une entreprise tient en deux mots : mémoire et décision. Ce qu'elle a appris, et ce qu'elle en fait. **J'appelle cognitive une entreprise où ce que l'un apprend, personne ou machine, change la manière dont les autres décident, et qui reste maîtresse de ce qu'elle sait.** Ce livre explique comment en devenir une.
+
 ## Ce qui se loue, et ce qui ne se loue pas {.unnumbered}
 Faut-il alors tout construire soi-même ? Aucune entreprise ne le pourrait. L'essentiel est de discerner ce qui peut être mis en location.
 
@@ -62,8 +64,6 @@ Je sais qu'aucune entreprise européenne n'est entièrement maîtresse de son in
 Je n'ai pas de chiffre pour le coût de l'attente, et je me méfierais de qui en donnerait un. Les études les plus solides se montrent bien plus nuancées que les discours. Sur plus de 12 000 entreprises européennes et américaines, l'adoption de l'IA s'accompagne d'un gain de productivité d'environ 4 % en moyenne, plus fort chez celles qui investissent aussi dans les données, les logiciels et la formation.⁴ Dans l'industrie américaine, elle commence par dégrader les résultats avant que les pionniers ne prennent de l'avance.⁵
 
 Ces chiffres ne condamnent pas l'attente. Ils décrivent un chemin long, qui descend avant de monter et récompense ceux qui transforment autre chose que leurs outils. Si c'est exact, la date à laquelle on part compte plus que le prix du billet.
-
-Une entreprise où ce que l'un apprend, personne ou machine, change la manière dont les autres décident, et qui reste maîtresse de ce qu'elle sait : c'est ce que j'appelle une entreprise cognitive. Ce livre explique comment le devenir.
 
 ---
 

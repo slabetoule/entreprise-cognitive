@@ -5,6 +5,8 @@ For most users, the episode lasted less than three weeks. Now picture it five ye
 
 Hence the first idea of this book: **a company must master its own intelligence. One that rents it hands its decisions over to someone else.** This is a question of survival before it is a question of performance. And when every company rents from the same few, the danger no longer belongs to one company but to a whole economy.
 
+A company's intelligence comes down to two words: memory and decision. What it has learned, and what it does with it. **I call a company cognitive when what one learns, person or machine, changes the way the others decide, and when it remains master of what it knows.** This book explains how to become one.
+
 ## What Can Be Rented, and What Cannot {.unnumbered}
 Must you then build everything yourself? No company could. What matters is telling apart what can safely be rented.
 
@@ -62,8 +64,6 @@ I know that no European company is fully master of its own intelligence. The pro
 I have no figure for the cost of waiting, and I would distrust anyone who offered one. The most solid studies are far more nuanced than the speeches. Across more than 12,000 European and American companies, AI adoption goes along with a productivity gain of about 4% on average, larger among those that also invest in data, software, and training.⁴ In American manufacturing, it starts by worsening results before the pioneers pull ahead.⁵
 
 These figures do not condemn waiting. They describe a long path, which goes down before it goes up and rewards those who transform something other than their tools. If that is right, the date you set out matters more than the price of the ticket.
-
-A company where what one learns, person or machine, changes the way the others decide, and which remains master of what it knows: that is what I call a cognitive enterprise. This book explains how to become one.
 
 ---
 

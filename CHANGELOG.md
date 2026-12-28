@@ -1,5 +1,9 @@
 # Journal des versions
 
+## 5.16, fin 2026
+
+- Introduction : la définition de l'entreprise cognitive remonte au début du texte, résumée en deux mots, mémoire et décision.
+
 ## 5.15, fin 2026
 
 - Chapitre 17 : l'auteur rappelle qu'il n'est pas juriste et que les règles des secteurs surveillés évoluent vite.
