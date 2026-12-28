@@ -7,6 +7,8 @@ You still rent certain models, those whose loss would inconvenience you without 
 
 No company will solve this problem alone; it is a continent's problem. Keeping a fallback on your premises and renting the rest, which this book calls hybrid, is the right answer for today. It must not become a way of settling into dependence. The goal has a name: a complete European stack, that is, all the layers an AI needs in order to run, from electricity to the model.
 
+The subject deserves a whole book, and I am working on it. It will be about the "AI factory," the plant where artificial intelligence is made and operated, and it will be written for chief information officers. It will deal with hardware, software, and geopolitics. The pages that follow keep to what an executive needs to know about it.
+
 ## Five Floors, Five States of Progress {.unnumbered}
 | Floor | What exists or is being prepared | What is still missing |
 |---|---|---|

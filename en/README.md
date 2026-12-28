@@ -1,6 +1,6 @@
 # The Cognitive Enterprise
 
-*Mastering Your Own Intelligence in the Age of Agents*, by Sylvain LABETOULE. Version 5.19, end of 2026.
+*Mastering Your Own Intelligence in the Age of Agents*, by Sylvain LABETOULE. Version 5.20, end of 2026.
 
 A book for executives: twenty-one chapters, a fictional company as a guiding thread, more than three hundred references, and a "What If I'm Wrong?" section in every chapter. English translation of [L'entreprise cognitive](../README.md); the French edition is the reference version.
 
@@ -28,4 +28,4 @@ The full legal text is in [LICENSE](../LICENSE).
 
 ## Cite
 
-> Sylvain LABETOULE, *The Cognitive Enterprise. Mastering Your Own Intelligence in the Age of Agents*, version 5.19, 2026, CC BY-SA 4.0. Translated from *L'entreprise cognitive. Maîtriser son intelligence au temps des agents*.
+> Sylvain LABETOULE, *The Cognitive Enterprise. Mastering Your Own Intelligence in the Age of Agents*, version 5.20, 2026, CC BY-SA 4.0. Translated from *L'entreprise cognitive. Maîtriser son intelligence au temps des agents*.

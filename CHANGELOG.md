@@ -1,5 +1,9 @@
 # Journal des versions
 
+## 5.20, fin 2026
+
+- « Pour aller plus loin » : annonce d'un livre en préparation sur l'« IA factory », destiné aux directeurs des systèmes d'information.
+
 ## 5.19, fin 2026
 
 - Conclusion réécrite : dix idées à retenir, puis une première décision. La pile européenne devient une partie distincte, « Pour aller plus loin », et le passage sur le matériel est clarifié.

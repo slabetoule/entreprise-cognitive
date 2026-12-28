@@ -7,6 +7,8 @@ Vous louez encore certains modèles, ceux dont la perte vous gênerait sans vous
 
 Aucune entreprise ne réglera seule ce problème, qui est celui d'un continent. Garder un relais chez soi et louer le reste, ce que ce livre appelle l'hybride, est la bonne réponse d'aujourd'hui. Elle ne doit pas devenir une manière de s'installer dans la dépendance. L'objectif a un nom : une pile européenne complète, c'est-à-dire toutes les couches dont une IA a besoin pour fonctionner, de l'électricité jusqu'au modèle.
 
+Le sujet mérite un livre entier, et j'y travaille. Il portera sur l'« IA factory », l'usine où se fabrique et s'exploite l'intelligence artificielle, et s'adressera aux directeurs des systèmes d'information. Il y sera question de matériel, de logiciel et de géopolitique. Les pages qui suivent s'en tiennent à ce qu'un dirigeant doit en savoir.
+
 ## Cinq étages, cinq états d'avancement {.unnumbered}
 | Étage | Ce qui existe ou se prépare | Ce qui manque encore |
 |---|---|---|
